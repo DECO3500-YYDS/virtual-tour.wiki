@@ -11,3 +11,7 @@ Prototype:
 [2. Medium Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Medium-Fidelity-Prototype)
 
 [3. High Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/High-Fidelity-Prototype)
+
+[Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
+
+[Exhibit](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Exhibit)
