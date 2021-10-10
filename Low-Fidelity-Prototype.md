@@ -46,5 +46,5 @@ Able to drag and drop the goods which displayed in the scene directly into the s
 
 ***
 ## Future plan
-
+We plan to complete the final study on persona to observe the use of context and complete the document of conceptual model. Generate medium fidelity prototype and conduct prototype evaluation.
 
