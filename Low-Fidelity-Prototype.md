@@ -1,1 +1,50 @@
 # Low Fidelity Prototype
+The long-term social isolation caused by COVID-19 has created a range of psychological problems, such as loneliness.
+
+***
+
+## Functions
+> Virtual Reality
+* The most important functions connect the whole system, including tourist attractions browsing, restaurant scene preview, souvenir display.
+
+> Online Shopping
+* Provide a separate chat interface to support direct communication between users and merchants.
+
+> Online Chatting
+* User visit location is marked, and available scenic spots are marked on the map.
+Access to basic information about nearby users, such as countries of interest, and support real-time chat and adding friends.
+
+> Attractions/Food Sharing
+* When users view the tourist attractions, relevant background sounds are played, including the sound of water, animal calls, etc., as well as the introduction of the scenic spot, food.
+
+***
+
+* VR function
+
+![](https://i.loli.net/2021/10/10/xmyJDa4dIcXsLAH.png)
+
+* Online Shopping
+
+1. Voice Input 
+
+![](https://i.loli.net/2021/10/10/ZL8gcfGPxiDswMY.png)
+
+Support voice input for retrieve countries, goods, attractions, etc.
+
+2. Drag & Drop
+
+![](https://i.loli.net/2021/10/10/vejyHdawqtcDBx3.png)
+
+* Attractions/Food Sharing
+
+![](https://i.loli.net/2021/10/10/q4kGPXVnCYbK1Ss.png)
+
+* Online Chatting
+
+![](https://i.loli.net/2021/10/10/vpDeV3jEsBidh5I.png)
+
+
+***
+## Future plan
+
+
