@@ -27,15 +27,15 @@ The user background study indicates that individuals have been using online virt
 
 The users in this project must be at least 18 years old. The project was created to address the concerns of those who were nervous about traveling and the desire to travel during the COVID-19 pandemic, and therefore the primary characteristics of the major intended audience are those who are passionate about travel but are restricted because of the outbreak. A major component of the project is head-mounted glasses for VR technology. Therefore, the target audience needs to have jobs and financial ability to afford the price of VR equipment and software. They need to be open to utilizing VR technology and completely at ease using VR technology. It is also important to note that the project will be reliant on network technology, and the target audience should have a certain degree of knowledge of using networks. That will be followed by user surveys to see whether there is any interest in the program.
 
-> One of the intended user personas has been conducted as follow:
-> Age: over 18 years old
-> Gender: both
-> Income level: over 0000 per year
-> Marital/family status: no limitation
-> Occupation: no limitation
-> Attitude: open to using VR technology and network technology
-> Interest/hobby: traveling
-> Skills: basic Internet access, no discomfort with using VR devices
-> Behaviors: have travel-related anxiety or desire to travel during the COVID-19 epidemic
+One of the intended user personas has been conducted as follow:
+* Age: over 18 years old
+* Gender: both
+* Income level: over 0000 per year
+* Marital/family status: no limitation
+* Occupation: no limitation
+* Attitude: open to using VR technology and network technology
+* Interest/hobby: traveling
+* Skills: basic Internet access, no discomfort with using VR devices
+* Behaviors: have travel-related anxiety or desire to travel during the COVID-19 epidemic
 
 For the primary intended audience, this product may help them to “travel” without having to interact with other people and thus avoiding contracting the virus. When they use virtual travel, not only can avoid illness, but can also release the urge to go.
