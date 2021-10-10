@@ -1,1 +1,1 @@
-Welcome to the virtual-tour wiki!
+Welcome to Team YYDS's wiki on Virtual Tour. All the documentation for VisitR can be viewed here:
