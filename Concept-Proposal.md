@@ -73,3 +73,35 @@ Virtual reality (VR) utilizes digital and behavioral interfaces to mimic the act
 |Jiayi Jiang (Prototype Development)|Familiar with Interactive design, ability to optimize designs with user feedback and current data.|Code, the complex projects cannot be completed.|My goal this semester is to improve my ability to work with team members and learn the process of perfect ideas, deep learning prototyping.|
 |Shuyi Chen (Project Management)|Familiar with user evaluation, good at analyzing user needs and design iterations.|Not good at code development, and lack of prototype development.|The aspiration is to gain more interaction design knowledge about social and mobile, understand the design requirement analysis from the perspective of users, and improve the ability of prototype development. In addition, the goal is to learn the skills needed for project management and better plan and control the process of project development.|
 |Ziyang Liu (Documentation)|Familiar with user research and using design thinking to test the prototype function and evaluate|Compared to the part of the code required in the design process to build the project, it is my weakness.|The goal of this semester is to review the design thinking I learned before and use it in this project. And learn new skills in the prototype development process.|
+
+# Reference List
+Black Dog Institute. (2020). Mental health ramifications of COVID-19: The Australian context. https://www.blackdoginstitute.org.au/
+
+Camilleri, A. R., & Chan, Y. C. (2020). Can’t resist splurging on online shopping? Here’s why. The Conversation. https://theconversation.com/cant-resist-splurging-on-onlineshopping-heres-why-138938
+
+Deng, Z., Benckendorff, P., & Wang, J. (2021). Travel live streaming: an affordance perspective. Information Technology & Tourism, 23(2),
+https://search.library.uq.edu.au/permalink/f/tbms52/TN_cdi_crossref_primary_10_1007_s40558_021_00199_1
+
+Grinberg, A., Careaga, J., Mehl, M., & O’Connor, M. (2014). Social engagement and user immersion in a socially based virtual world. Computers In Human Behavior, 36, 479-486. https://doi.org/10.1016/j.chb.2014.04.008
+
+Guttentag, D. (2010). Virtual reality: Applications and implications for tourism. Tourism Management, 31(5), 637-651. https://doi.org/10.1016/j.tourman.2009.07.003
+
+Hossain, M. M., Sultana, A., & Purohit, N. (2020). Mental health outcomes of quarantine and isolation for infection prevention: A systematic umbrella review of the global evidence. Epidemiology and Health, 42, 1–11. https://doi.org/10.4178/epih.e2020038
+
+Hudson, S., Matson-Barkat, S., Pallamin, N., & Jegou, G. (2019). With or without you? Interaction and immersion in a virtual reality experience. Journal Of Business Research, 100, 459-468. https://doi.org/10.1016/j.jbusres.2018.10.062
+
+Klurman, M. (2021). Prime members can try Amazon's new virtual travel experiences for free — here's what the platform is like to use and some of the best tours to try. https://www.businessinsider.com/amazon-explore-virtual-travel-review
+
+Lee, S., Lee, M., & Jeong, M. (2021). The role of virtual reality on information sharing and seeking behaviors. Journal Of Hospitality And Tourism Management, 46, 215-223. https://doi.org/10.1016/j.jhtm.2020.12.010
+
+Löfgren, O. (1999). On Holiday A History of Vacationing. California Scholarship Online. https://california.universitypressscholarship.com/view/10.1525/california/9780520217676.001.0001/upso-9780520217676
+
+Staffieri, S., Cavagnaro, E., & Rowson, B. (2018). Change as a travel benefit: Exploring the impact of travel experiences on Italian youth. Research In Hospitality Management, 7(2), 81-89. https://doi.org/10.1080/22243534.2017.1444712
+
+Stone, M., & Petrick, J. (2013). The Educational Benefits of Travel Experiences. Journal Of Travel Research, 52(6), 731-744. https://doiorg.ezproxy.library.uq.edu.au/10.1177/0047287513500588
+
+Wilkins, H. (2010). Souvenirs: What and why we buy. Journal of Travel Research. Journal of Travel Research, 50(3), 239–247. https://doi.org/10.1177/0047287510362782
+
+World Tourism Organization. (2020). UNWTO World Tourism Barometer, May 2020 – Special focus on the Impact of COVID-19 (Summary). UNWTO. Madrid. https://doi.org/10.18111/9789284421817
+
+Zhang, W., Wang, Y., & Zhang, T. (2021). Can “Live Streaming” Really Drive Visitors to the Destination? From the Aspect of “Social Presence”. SAGE Open, 11(1), https://search.library.uq.edu.au/permalink/f/tbms52/TN_cdi_scopus_primary_2011037536
