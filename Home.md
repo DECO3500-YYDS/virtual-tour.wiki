@@ -15,3 +15,8 @@ Prototype:
 [Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
 
 [Exhibit](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Exhibit)
+
+***
+[Standups](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Standups)
+
+[Reflection](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Reflection)
