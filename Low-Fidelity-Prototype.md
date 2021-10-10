@@ -1,5 +1,5 @@
 # Low Fidelity Prototype
-The long-term social isolation caused by COVID-19 has created a range of psychological problems, such as loneliness.
+The problem of we care is the mental health of people who have long-term social isolation experience caused by COVID-19, such as loneliness.
 
 ***
 
