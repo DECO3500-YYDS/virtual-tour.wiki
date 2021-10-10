@@ -1,1 +1,1 @@
-<center>**Team YYDS**</center>
+**Team YYDS**
