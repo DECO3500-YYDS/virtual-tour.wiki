@@ -2,3 +2,9 @@ Welcome to Team YYDS's wiki on Virtual Tour! All the documentation for VisitR ca
 
 ***
 [Concept Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
+
+***
+Prototype:
+[1. Low Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Low-Fidelity-Prototype)
+[2. Medium Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Medium-Fidelity-Prototype)
+[3. High Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/High-Fidelity-Prototype)
