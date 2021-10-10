@@ -26,12 +26,12 @@ Access to basic information about nearby users, such as countries of interest, a
 * Online Shopping
 
 1. Voice Input 
+Support voice input for retrieve countries, goods, attractions, etc.
 
 ![](https://i.loli.net/2021/10/10/ZL8gcfGPxiDswMY.png)
 
-Support voice input for retrieve countries, goods, attractions, etc.
-
 2. Drag & Drop
+Able to drag and drop the goods which displayed in the scene directly into the shopping cart.
 
 ![](https://i.loli.net/2021/10/10/vejyHdawqtcDBx3.png)
 
