@@ -3,6 +3,8 @@ Welcome to Team YYDS's wiki on Virtual Tour! All the documentation for VisitR ca
 ***
 [Conceptual Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
 
+[Research Process](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Research-Process)
+
 ***
 Prototype:
 
