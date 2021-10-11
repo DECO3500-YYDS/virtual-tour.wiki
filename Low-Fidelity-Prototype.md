@@ -35,12 +35,13 @@ For online shopping, we will provide a separate chat interface for direct commun
 users and sellers, and voice input for faster retrieval.In addition, based on the results of the study, 
 we plan to add a drag-and-drop feature. 
 
-* Voice Input 
+* **Voice Input**
+
 Support voice input for retrieve countries, goods, attractions, etc.
 
 ![](https://i.loli.net/2021/10/10/ZL8gcfGPxiDswMY.png)
 
-*  Drag & Drop
+*  **Drag & Drop**
 
 Able to drag and drop the goods which displayed in the scene directly into the shopping cart.
 If the user sees an item available for purchase while viewing a scenic spot, for example, the star represents the item available for purchase, so the user can drag the star directly into the shopping cart, thus achieving a faster way to shop.
