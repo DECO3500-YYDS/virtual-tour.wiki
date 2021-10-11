@@ -4,6 +4,6 @@
 
 # Introduction & Screenshots
 ## Entrance
-![Entrance](https://i.loli.net/2021/10/11/vgXCJdwGWT1eAuI.jpg)
+<a href="https://sm.ms/image/vgXCJdwGWT1eAuI" target="_blank"><img src="https://i.loli.net/2021/10/11/vgXCJdwGWT1eAuI.jpg" width="50%" height="50%"></a>
 
 ## Login, Sign Up & Select Country
