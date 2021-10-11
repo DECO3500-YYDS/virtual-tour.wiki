@@ -1,6 +1,7 @@
 Welcome to Team YYDS's wiki on Virtual Tour! All the documentation for VisitR can be viewed here:
 
 ***
+
 [Conceptual Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
 
 [User Research](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Research)
@@ -8,6 +9,7 @@ Welcome to Team YYDS's wiki on Virtual Tour! All the documentation for VisitR ca
 [Research Process](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Research-Process)
 
 ***
+
 Prototype:
 
 [1. Low Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Low-Fidelity-Prototype)
@@ -23,6 +25,7 @@ Prototype:
 [Exhibit](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Exhibit)
 
 ***
+
 [Standups](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Standups)
 
 [Reflection](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Reflection)
