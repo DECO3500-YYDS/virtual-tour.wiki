@@ -3,6 +3,8 @@ Welcome to Team YYDS's wiki on Virtual Tour! All the documentation for VisitR ca
 ***
 [Conceptual Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
 
+[User Research](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Research)
+
 [Research Process](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Research-Process)
 
 ***
@@ -13,6 +15,8 @@ Prototype:
 [2. Medium Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Medium-Fidelity-Prototype)
 
 [3. High Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/High-Fidelity-Prototype)
+
+[User Feedback](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Feedback)
 
 [Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
 
