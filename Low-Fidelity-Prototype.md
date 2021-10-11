@@ -57,7 +57,6 @@ For online chat, considering the simultaneity of social interaction, we designed
 view the user's interest and choose whether to add friends or chat online. Not only the user's location will be marked, but the location of scenic spots will also be marked for easy viewing.
 
 ![](https://i.loli.net/2021/10/10/vpDeV3jEsBidh5I.png)
-
 ***
 ## Future plan
 
