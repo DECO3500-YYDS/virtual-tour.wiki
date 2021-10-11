@@ -4,8 +4,8 @@
 
 # Introduction & Screenshots
 ## Entrance
-![Entrance](https://ibb.co/WxFqQV4)
+![1.png](https://i.loli.net/2021/10/11/9dIzRCKwPTrqt4p.png)
 ## Login, Sign Up & Select Country
-![Login](https://ibb.co/b2fHcLG)
-![Sign Up](https://ibb.co/YkmFbSR)
-![Select Country](https://ibb.co/LCPcBcF)
+![2.png](https://i.loli.net/2021/10/11/etJPZk1Evsi3mjB.png)
+![3.png](https://i.loli.net/2021/10/11/lbWMExCAIPZL5wc.png)
+![4.png](https://i.loli.net/2021/10/11/GxWaklBdMors8IR.png)
