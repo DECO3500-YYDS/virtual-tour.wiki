@@ -1,5 +1,5 @@
 # Overview
-Based on our system design principles, we switched to Adobe XD to develop our paper prototypes into medium-fidelity prototypes. After the last presentation, we did interviews, got some opinions from tutors, and did iterations from the last prototype.
+Based on our system design principles, we switched to Adobe XD to develop our paper prototypes into medium-fidelity prototypes. After the last presentation, we interviewed some people, got some opinions from tutors, and did iterations from the last prototype.
 
 # Functions
 <a href="https://sm.ms/image/cVoM8TjG54EDItY" target="_blank"><img src="https://i.loli.net/2021/10/11/cVoM8TjG54EDItY.png" width="60%" height="60%"></a>
