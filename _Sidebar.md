@@ -14,6 +14,9 @@ Prototype:
 
 [Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
 
+- [Evaluation protocol](Evaluation-protocol)
+
+
 [Exhibit](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Exhibit)
 
 ***
