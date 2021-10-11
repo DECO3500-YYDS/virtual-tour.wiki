@@ -42,8 +42,6 @@ Able to drag and drop the goods which displayed in the scene directly into the s
 * Online Chatting
 
 ![](https://i.loli.net/2021/10/10/vpDeV3jEsBidh5I.png)
-
-
 ***
 ## Future plan
 
