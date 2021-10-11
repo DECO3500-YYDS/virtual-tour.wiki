@@ -1,9 +1,15 @@
 [Home](https://github.com/DECO3500-YYDS/virtual-tour/wiki)
 
 ***
-[Concept Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
+
+[Conceptual Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
+
+[User Research](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Research)
+
+[Research Process](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Research-Process)
 
 ***
+
 Prototype:
 
 [1. Low Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Low-Fidelity-Prototype)
@@ -12,14 +18,14 @@ Prototype:
 
 [3. High Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/High-Fidelity-Prototype)
 
+[User Feedback](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Feedback)
+
 [Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
-
-- [Evaluation protocol](Evaluation-protocol)
-
 
 [Exhibit](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Exhibit)
 
 ***
+
 [Standups](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Standups)
 
 [Reflection](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Reflection)
