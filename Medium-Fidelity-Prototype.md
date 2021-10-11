@@ -4,6 +4,6 @@
 
 # Introduction & Screenshots
 ## Entrance
-![Entrance](https://i.loli.net/2021/10/11/qyda1wcKhZn34ru.png)
+![Entrance](https://i.loli.net/2021/10/11/vgXCJdwGWT1eAuI.jpg)
 
 ## Login, Sign Up & Select Country
