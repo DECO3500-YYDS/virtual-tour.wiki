@@ -29,26 +29,32 @@ Based on our system design principles, we switched to Adobe XD to develop our pa
 To access the main page of this application, users must first create an account. Login accounts are essential since each user is required to have their own account system in later functions. Users can edit their profile information (e.g., name, address) at any time. Once through the page, users can start selecting the countries they want to virtually travel to.
 
 ## VR Home Page
-<a href="https://sm.ms/image/USAyBCaqfh3g6wR" target="_blank"><img src="https://i.loli.net/2021/10/11/USAyBCaqfh3g6wR.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/2METuQxySLe4cj6" target="_blank"><img src="https://i.loli.net/2021/10/11/2METuQxySLe4cj6.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/kmtbKHq2TDzJepn" target="_blank"><img src="https://i.loli.net/2021/10/11/kmtbKHq2TDzJepn.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/kzlBZI6TucWjDgK" target="_blank"><img src="https://i.loli.net/2021/10/11/kzlBZI6TucWjDgK.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/ayn3HhbtIBeUmA9" target="_blank"><img src="https://i.loli.net/2021/10/11/ayn3HhbtIBeUmA9.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/qKckwQ4BtSCbYHy" target="_blank"><img src="https://i.loli.net/2021/10/11/qKckwQ4BtSCbYHy.jpg" width="15%" height="15%"/></a>
+<a href="https://sm.ms/image/USAyBCaqfh3g6wR" target="_blank"><img src="https://i.loli.net/2021/10/11/USAyBCaqfh3g6wR.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/2METuQxySLe4cj6" target="_blank"><img src="https://i.loli.net/2021/10/11/2METuQxySLe4cj6.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/kmtbKHq2TDzJepn" target="_blank"><img src="https://i.loli.net/2021/10/11/kmtbKHq2TDzJepn.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/kzlBZI6TucWjDgK" target="_blank"><img src="https://i.loli.net/2021/10/11/kzlBZI6TucWjDgK.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/ayn3HhbtIBeUmA9" target="_blank"><img src="https://i.loli.net/2021/10/11/ayn3HhbtIBeUmA9.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/qKckwQ4BtSCbYHy" target="_blank"><img src="https://i.loli.net/2021/10/11/qKckwQ4BtSCbYHy.jpg" width="15%" height="15%"></a>
 
 ## Map
-<a href="https://sm.ms/image/1mHha9PgldWif3E" target="_blank"><img src="https://i.loli.net/2021/10/11/1mHha9PgldWif3E.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/DATdKLGBQUwJ1Wu" target="_blank"><img src="https://i.loli.net/2021/10/11/DATdKLGBQUwJ1Wu.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/NgwIW7zpyLehP29" target="_blank"><img src="https://i.loli.net/2021/10/11/NgwIW7zpyLehP29.jpg" width="15%" height="15%"/></a>
+<a href="https://sm.ms/image/1mHha9PgldWif3E" target="_blank"><img src="https://i.loli.net/2021/10/11/1mHha9PgldWif3E.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/DATdKLGBQUwJ1Wu" target="_blank"><img src="https://i.loli.net/2021/10/11/DATdKLGBQUwJ1Wu.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/NgwIW7zpyLehP29" target="_blank"><img src="https://i.loli.net/2021/10/11/NgwIW7zpyLehP29.jpg" width="15%" height="15%"></a>
 
 ## Community
-<a href="https://sm.ms/image/3Kn5TZQaJwN4CRr" target="_blank"><img src="https://i.loli.net/2021/10/11/3Kn5TZQaJwN4CRr.jpg" width="15%" height="15%"/></a>
-<a href="https://sm.ms/image/C1eKjncm3uH9VN4" target="_blank"><img src="https://i.loli.net/2021/10/11/C1eKjncm3uH9VN4.jpg" width="15%" height="15%"/></a>
+<a href="https://sm.ms/image/3Kn5TZQaJwN4CRr" target="_blank"><img src="https://i.loli.net/2021/10/11/3Kn5TZQaJwN4CRr.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/C1eKjncm3uH9VN4" target="_blank"><img src="https://i.loli.net/2021/10/11/C1eKjncm3uH9VN4.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/z1xMSvfPB4TEjuQ" target="_blank"><img src="https://i.loli.net/2021/10/12/z1xMSvfPB4TEjuQ.jpg" width="15%" height="15%"></a>
 
 ## Messages
-
+<a href="https://sm.ms/image/nDRTkwQcMGZVljO" target="_blank"><img src="https://i.loli.net/2021/10/12/nDRTkwQcMGZVljO.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/wNY8lsXEK63Oe5J" target="_blank"><img src="https://i.loli.net/2021/10/12/wNY8lsXEK63Oe5J.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/dfrw1IoNTMUjCGm" target="_blank"><img src="https://i.loli.net/2021/10/12/dfrw1IoNTMUjCGm.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/N79DVnbeFKIOiLq" target="_blank"><img src="https://i.loli.net/2021/10/12/N79DVnbeFKIOiLq.jpg" width="15%" height="15%"></a>
 
 ## Profile
-
+<a href="https://sm.ms/image/haeI6OMTAL8jf7K" target="_blank"><img src="https://i.loli.net/2021/10/12/haeI6OMTAL8jf7K.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/JkAKoLNMQZTESsY" target="_blank"><img src="https://i.loli.net/2021/10/12/JkAKoLNMQZTESsY.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/dQ2CX4qVzbHBolU" target="_blank"><img src="https://i.loli.net/2021/10/12/dQ2CX4qVzbHBolU.jpg" width="15%" height="15%"></a>
 
 # Future Plan
