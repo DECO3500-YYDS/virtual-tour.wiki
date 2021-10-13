@@ -1,4 +1,4 @@
-# Background
+## Background
 The problem we care about is the mental health of people who have long-term social isolation experiences caused by COVID-19, such as loneliness, and we are trying to temporarily ease some people's anxiety about not being able to travel. Before we do the low-fid prototype, we did a lot of research that fully proved the hazards of people in a closed environment. After discussion, we found that through virtual reality tourism, users can browse the scenery of various places online, and use the form of spatial interaction to improve users' sense of immersion and make users more interested. At the same time, the model improves user insight, social participation, and experience. To some extent, this can alleviate the increased frustration caused by people's inability to explore new things during isolation, and improve users' mobility psychological awareness.
 
 For the low-fid prototype, we worked on Figma. We made an original design that only include the function parts.
