@@ -14,7 +14,9 @@
 
 [User Research](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Research)
 
-[Stand-ups](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Stand-ups)
+[Stand-ups I](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Stand-ups-I)
+
+[Stand-ups II](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Stand-ups-II)
 
 [Conceptual Model](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Model)
 
