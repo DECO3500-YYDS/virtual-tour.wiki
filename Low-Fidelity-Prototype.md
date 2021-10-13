@@ -1,13 +1,11 @@
-**Background**  
-
+# Background
 The problem we care about is the mental health of people who have long-term social isolation experiences caused by COVID-19, such as loneliness, and we are trying to temporarily ease some people's anxiety about not being able to travel. Before we do the low-fid prototype, we did a lot of research that fully proved the hazards of people in a closed environment. After discussion, we found that through virtual reality tourism, users can browse the scenery of various places online, and use the form of spatial interaction to improve users' sense of immersion and make users more interested. At the same time, the model improves user insight, social participation, and experience. To some extent, this can alleviate the increased frustration caused by people's inability to explore new things during isolation, and improve users' mobility psychological awareness.
 
 For the low-fid prototype, we worked on Figma. We made an original design that only include the function parts.
 
 [Link to Figma](https://www.figma.com/file/yKMINGdVrBAY5LkJX1dc5A/Prototype-of-VR-Tourism?node-id=0%3A1)
 
-**Functions**  
-
+# Functions
 _Virtual Reality_  
 * The most important functions connect the whole system, including tourist attractions browsing, restaurant scene preview, souvenir display.
 
@@ -20,8 +18,7 @@ _Online Chatting_
 _Attractions/Food Sharing_
 * When users view the tourist attractions, relevant background sounds are played, including the sound of water, animal calls, etc., as well as the introduction of the scenic spot, food.
 
-**VR function**
-
+## VR function
 This feature will be throughout the system, including tourist attractions viewing, restaurant scene preview, and souvenir display. The VR function will be displayed in the bottom left of each interface that supports this feature, and users can click the icon to load the VR mode.
 
 ![](https://i.loli.net/2021/10/10/xmyJDa4dIcXsLAH.png)
