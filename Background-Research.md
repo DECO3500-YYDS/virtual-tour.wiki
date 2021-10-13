@@ -13,9 +13,11 @@
 
 ### Participant Responses
 **Participant 1**
+
 Participant 1 liked to travel but was not interested in traveling without leaving his home, and thought only the virtual travel application with very top-notch technology would appeal to him. He felt that the social functions of the software should have the features for adding friends and traveling together, and the mobility functions should have features to teleport to a location via specific coordinates. He thought the VR feature was great and the sharing feature would help him travel with friends, but the shopping feature was too redundant and he thought it could be removed.
 
 **Participant 2**
+
 Participant 2 travels during his vacations and believes that the epidemic has affected his travel plans. He is willing to try to travel without leaving home, he usually likes to play games and wants to travel virtually as a game. He wants to travel with his friends in a social way and move in a way that he can control the front, back, left, and right with the joystick. He is not satisfied with the shopping function and thinks it can be removed. The suggestion for the system is that the scenes built can be more detailed.
 
 ## Persona
