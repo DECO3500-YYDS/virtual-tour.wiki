@@ -39,7 +39,7 @@ For the attractions and food sharing, we plan to design a collection feature, wh
 
 ![](https://i.loli.net/2021/10/10/q4kGPXVnCYbK1Ss.png)
 
-##Online Chatting
+## Online Chatting
 For online chat, considering the simultaneity of social interaction, we designed to provide a real-time updated map of the user's location view. Users can open the map to see if there are other users visiting the site together, and the concept will include a popup of user information to view the user's interest and choose whether to add friends or chat online. Not only the user's location will be marked, but the location of scenic spots will also be marked for easy viewing.
 
 ![](https://i.loli.net/2021/10/10/vpDeV3jEsBidh5I.png)
