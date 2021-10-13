@@ -1,6 +1,5 @@
-# Background Research
-## Literature Research
-## User Research
+# Literature Research
+# User Research
 **Interview Questions:**  
 * If there is a way to travel without leaving home, are you willing to try? If not, is there any reason? If so, what form do you want to adopt?
 * If there is an application of virtual tourism, what functions do you think can attract you?
