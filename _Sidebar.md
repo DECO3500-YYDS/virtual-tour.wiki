@@ -4,6 +4,8 @@
 
 [Initial Design Concepts](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Initial-Design-Concepts)
 
+***
+
 [Low Fidelity Prototype](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Low-Fidelity-Prototype)
 
 [Medium Fidelity Prototype](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Medium-Fidelity-Prototype)
@@ -17,6 +19,8 @@
 [Conceptual Model](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Model)
 
 [Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
+
+***
 
 [Project Plan](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Project-Plan)
 
