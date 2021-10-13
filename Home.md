@@ -5,5 +5,3 @@ The problem we care about is the mental health of people who have long-term soci
 # Promotional Material
 ## Poster
 ## Brochure
-
-## prototype
