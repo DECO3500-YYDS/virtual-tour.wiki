@@ -1,29 +1,7 @@
-Welcome to Team YYDS's wiki on Virtual Tour! All the documentation for VisitR can be viewed here:
+Welcome to Team YYDS's wiki on Virtual Tour!
 
-***
+The problem we care about is the mental health of people who have long-term social isolation experiences caused by COVID-19, such as loneliness, and we are trying to temporarily ease some people's anxiety about not being able to travel. This wiki will explain how to deploy it, as well as our design approach and how we came up with this prototype design.
 
-[Conceptual Proposal](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Proposal)
-
-[User Research](https://github.com/DECO3500-YYDS/virtual-tour/wiki/User-Research)
-
-[Research Process](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Research-Process)
-
-***
-
-Prototype:
-
-[1. Low Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Low-Fidelity-Prototype)
-
-[2. Medium Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Medium-Fidelity-Prototype)
-
-[3. High Fidelity](https://github.com/DECO3500-YYDS/virtual-tour/wiki/High-Fidelity-Prototype)
-
-[Testing & Evaluation](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Testing-&-Evaluation)
-
-[Exhibit](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Exhibit)
-
-***
-
-[Standups](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Standups)
-
-[Reflection](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Reflection)
+# Promotional Material
+## Poster
+## Information Sheet
