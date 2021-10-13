@@ -45,6 +45,7 @@ I think the color of the website can be changed slightly, because the overall co
 In step 7, I clicked the '1'. I thought it would pop up something similar to a landmark like the character icon above. As a result, I directly jumped to another interface. Suddenly, it seems that the middle connection part is gone, and from the user's point of view, if I want to click other '1' icons, but because of the wrong point, It's annoying to jump to the introduction of another scenic spot. You can consider adding a connecting part in the middle.
 5.Is there anything you expect to find that is not there?	
 I think the functions of this software are quite comprehensive. At present, I haven't found any functions that need to be added.
+
 **Any suggestions on how to improve the app?**
 
 
