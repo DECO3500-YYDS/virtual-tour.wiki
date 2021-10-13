@@ -1,12 +1,5 @@
 # Prototype 2 User Testing 1.0
 ##  Evaluation protocol
-### Introduction
-
-Hello, I am who researcher from the YYDS team at the University of Queensland. We are investigating the feasibility of virtual tourism under the influence of the epidemic. Today, we hope to use prototype to simulate some tasks of virtual tourism to understand how people experience virtual tourism and its advantages and disadvantages.
-
-We pay special attention to the problems you encounter when using the virtual travel app. And other feelings during use.
-
-We need you to fill out a consent form and tell you the purpose of today's task and how to provide feedback. This is a voluntary task, if you feel uncomfortable, please stop at any time. In this process, you will not be evaluated in any way, we only evaluate the deficiencies in the virtual tour program.
 
 ### Consent
 
