@@ -1,11 +1,11 @@
-* Background Research
-** Literature Research
-** User Research
+# Background Research
+## Literature Research
+## User Research
 
-* Initial Design Concepts
+# Initial Design Concepts
 
-* Low Fidelity Prototype
+# Low Fidelity Prototype
 
-* Medium Fidelity Prototype
+# Medium Fidelity Prototype
 
-* High Fidelity Prototype
+# High Fidelity Prototype
