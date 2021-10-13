@@ -1,4 +1,3 @@
-# Medium Fidelity Prototype
 **Overview**  
 Based on our system design principles, we switched to Adobe XD to develop our paper prototypes into medium-fidelity prototypes. After the last presentation, we interviewed some people, got some opinions from tutors, and did iterations from the last prototype.
 
