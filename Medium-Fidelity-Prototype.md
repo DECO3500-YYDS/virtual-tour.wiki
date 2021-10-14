@@ -59,3 +59,4 @@ To access the main page of this application, users must first create an account.
 <a href="https://sm.ms/image/dQ2CX4qVzbHBolU" target="_blank"><img src="https://i.loli.net/2021/10/12/dQ2CX4qVzbHBolU.jpg" width="15%" height="15%"></a>
 
 # Future Plan
+We will conduct more user surveys to determine the final function of the product, and develop 2D and 3D scenes in unity to realize VR function.
