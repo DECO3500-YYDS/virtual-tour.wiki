@@ -6,11 +6,8 @@ The problem we care about is the mental health of people who have long-term soci
 The long-term social isolation caused by COVID-19 has created a range of psychological problems, such as loneliness.
 Some people are anxious about not being able to travel during COVID-19.
 
-## Content
-### Home
-### Design process
-Background Research
-
+## Design process
+Background Research<br>
 Initial Design Concept
 
 1, Low Fidelity Prototype
