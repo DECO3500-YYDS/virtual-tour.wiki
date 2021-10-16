@@ -8,13 +8,10 @@ Some people are anxious about not being able to travel during COVID-19.
 
 ## Design process
 Background Research<br>
-Initial Design Concept
-
-1, Low Fidelity Prototype
-
-2, Medium Fidelity Prototype
-
-3, High Fidelity Prototype
+Initial Design Concept<br>
+1, Low Fidelity Prototype<br>
+2, Medium Fidelity Prototype<br>
+3, High Fidelity Prototype<br>
 
 
 # Promotional Material
