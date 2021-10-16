@@ -5,6 +5,15 @@ For the low-fid prototype, we worked on Figma. We made an original design that o
 
 [Link to Figma](https://www.figma.com/file/yKMINGdVrBAY5LkJX1dc5A/Prototype-of-VR-Tourism?node-id=0%3A1)
 
+<a href="https://sm.ms/image/NB7ih84Lw6uQSEb" target="_blank"><img src="https://i.loli.net/2021/10/17/NB7ih84Lw6uQSEb.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/r3U5QeBCmTsbG1E" target="_blank"><img src="https://i.loli.net/2021/10/17/r3U5QeBCmTsbG1E.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/1egjsc4INwYpTJx" target="_blank"><img src="https://i.loli.net/2021/10/17/1egjsc4INwYpTJx.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/aLFeMdWmEU19Ghl" target="_blank"><img src="https://i.loli.net/2021/10/17/aLFeMdWmEU19Ghl.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/tPN8JDLjqa4nomU" target="_blank"><img src="https://i.loli.net/2021/10/17/tPN8JDLjqa4nomU.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/deicoZR79G2r5Q3" target="_blank"><img src="https://i.loli.net/2021/10/17/deicoZR79G2r5Q3.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/kqCh4byLxuivj9R" target="_blank"><img src="https://i.loli.net/2021/10/17/kqCh4byLxuivj9R.jpg" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/ECD9iGezrSv4u2a" target="_blank"><img src="https://i.loli.net/2021/10/17/ECD9iGezrSv4u2a.jpg" width="15%" height="15%"></a>
+
 # Functions
 _Virtual Reality_  
 * The most important functions connect the whole system, including tourist attractions browsing, restaurant scene preview, souvenir display.
