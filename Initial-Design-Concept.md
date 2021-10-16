@@ -1,10 +1,14 @@
-## Virtual Tour
+# Initial Platform (changed)
+The project employs virtual reality (VR) technology to create the visualization and interactivity of situations. The immersive VR system is a reasonably sophisticated way to experience tourist destinations while users wearing VR glasses with different sensors recording their motions. This makes it possible to change sceneries and implement functionalities. The VR sceneries in the program are produced by utilizing high-definition cameras and drones to take pictures of famous sites, and then post-processing is done by the team. The user may control the camera's orientation by moving the headset and interacting with the screen using gestures, rather than a mouse while starting a journey. In addition, the software will send users postcards via email after each journey they take to give them a boost in their enjoyment of the app and allow them to share their trip history with their friends. Shoppers may purchase local goods and other items in addition to using the trip program. The shopping cart logo will pop up when users approach the attraction, and they may enter the purchasing page via the gesture sensor. The system will provide a link to local specialties to purchase. The product will arrive a few weeks after purchase when payment is received.
+
+# Virtual Tour
 We use VR as a virtual tourism technology to visit sites. Visitors may accept virtual experiences instead of real visits to threatened locations. Users can point to the ruins of certain ruins (such as stadiums) and view the ruins superimposed on the existing ruins display. Virtual reconstruction. And Rewind Rome allows visitors to travel to various areas of the ancient city to watch the scene after reconstruction. In addition, VR also has its own advantages for environmental protection, for natural environments that cannot be damaged by human activities, such as the Great Barrier Reef. Tourists can avoid harm to these natural environments by visiting the virtual world.
 
-## Virtual Shopping
+# Virtual Shopping (dropped)
 We planned to build an environment of virtual shopping. Capture and pointing technology, virtual shopping cart technology, and voice input function were planned to add to the virtual shopping scene. Select and operate products in the virtual reality store prototype and use virtual hand technology. This technique uses a motion controller with buttons to trigger interaction. In the grasping and pointing technology, the user will control the laser tracker beam through the trigger button of the HTC Vive controller on his hand, so as to implement interaction.
 
-## Online Society
+# Online Society
+We plan to build chat rooms and communities. In chat rooms, users not only can only use text and image chatbox but also can use virtual agents to sit together to chat in the real scenes. In the idea proposed in this concept, the user is placed in a virtual world, can walk, talk, and interact in real-time. And the community is a place where people may share and discuss travel experiences.
 
-
-## Local Cuisine
+# Local Cuisine Recommendation (dropped)
+In the food recommendation feature we envision, we intended to use a rating system to provide interested users with restaurants that perform well. In our design, we tried to introduce VR technology in it, and local language can be played when introducing local food to increase the user's experience. In addition, external information will also change people's perception of the food, such as the reputation of the food, so we can try to introduce the local cuisine and give other tourists' feedback on it.
