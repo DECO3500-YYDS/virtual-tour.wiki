@@ -1,5 +1,9 @@
 # Design Guidance
 We focus on those who are forced to live in isolation due to the epidemic and are unable to travel, as well as those who are unable to travel due to economic reasons.By creating interfaces and applications that echo the conceptual model, it is easier for users to learn how to use new products.When users have to give up their travel due to force majeure, they can solve social and mobile problems by providing virtual reality software. 
+### Inspiration
+**Amazon Explore**
+![](https://static.cnbetacdn.com/article/2020/0930/bcf25c95e5a3fcb.png)
+
 # System requirements
 * Provide virtual reality technology.
 * Provide social and mobile technologies
