@@ -14,8 +14,3 @@ Initial Design Concept<br>
 3, High Fidelity Prototype<br>
 
 
-# Promotional Material
-## Poster
-## Brochure
-
-# Work Distribution
