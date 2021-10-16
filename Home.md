@@ -7,7 +7,7 @@ The long-term social isolation caused by COVID-19 has created a range of psychol
 Some people are anxious about not being able to travel during COVID-19.
 
 ## Content
-### ## Home
+### Home
 
 
 # Promotional Material
