@@ -7,7 +7,13 @@ The long-term social isolation caused by COVID-19 has created a range of psychol
 Some people are anxious about not being able to travel during COVID-19.
 
 # Design process
-## Background Research<br>
+## Background Research<be>
+1)   Virtual Reality
+2)   Online Shopping
+3)   Online Chatting（❌）
+4)   Attractions/Food Sharing（❌）
+5)   Real-time Map
+
 ## Initial Design Concept<be>
 1, Low Fidelity Prototype<br>
 2, Medium Fidelity Prototype<br>
