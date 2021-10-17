@@ -9,8 +9,8 @@ Some people are anxious about not being able to travel during COVID-19.
 # Design process
 ## Background Research<be>
 1)   Virtual Reality
-2)   Online Shopping
-3)   Online Chatting（❌）
+2)   Online Shopping（❌）
+3)   Online Chatting
 4)   Attractions/Food Sharing（❌）
 5)   Real-time Map
 
