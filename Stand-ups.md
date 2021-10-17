@@ -30,6 +30,11 @@
 
 * **Medium Fidelity Prototype**
 
+<a href="https://sm.ms/image/7ZkSLhtFzerx8qU" target="_blank"><img src="https://i.loli.net/2021/10/17/7ZkSLhtFzerx8qU.png" width="700" height="auto"></a>
+<a href="https://sm.ms/image/dVC9jQkKcFD3zLg" target="_blank"><img src="https://i.loli.net/2021/10/17/dVC9jQkKcFD3zLg.png" width="700" height="auto"></a>
+<a href="https://sm.ms/image/LXwgTNARVqnPrJo" target="_blank"><img src="https://i.loli.net/2021/10/17/LXwgTNARVqnPrJo.png" width="700" height="auto" >
+</a>
+
 ### Feedback
 * **The functions of social are too complicated.**
 * **Some functions are deliberately added to achieve social technology.**
