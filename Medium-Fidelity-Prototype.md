@@ -6,7 +6,7 @@ Based on our system design principles, we switched to Adobe XD to develop our pa
 
 _Virtual Tour_
 
-*  It is highlighted function in the system, and used on tourist attractions browsing. Users can use VR to travel virtually, and it will be improved in the next fidelity prototype by Unity 3D.
+*  It is highlighted function in the system, and used on tourist attractions browsing. Users can travel virtually, and it will be improved in the next fidelity prototype by Unity 3D.
 
 _Online Community & Chatting_
 
