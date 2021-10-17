@@ -29,3 +29,8 @@
 <a ><img src="https://i.loli.net/2021/10/17/EoVnRKANUDj8a14.png" width="45%" height="45%"></a>
 
 * **Medium Fidelity Prototype**
+
+### Feedback
+* **The functions of social are too complicated.**
+* **Some functions are deliberately added to achieve social technology.**
+
