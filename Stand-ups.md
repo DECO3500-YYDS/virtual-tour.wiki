@@ -17,6 +17,9 @@
 
 ### Feedback
 
+* **The shopping feature is very confusing.**
+* **The functional features of social and mobile technologies are ambiguous.**
+
 
 
 # Stand ups II
