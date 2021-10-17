@@ -29,7 +29,7 @@ _Real-time Map_
 
 To access the main page of this application, users must first create an account. Login accounts are essential since each user is required to have their own account system in later functions. Users can edit their profile information (e.g., name, address) at any time. Once through the page, users can start selecting the countries they want to virtually travel to.
 
-## VR Home Page
+## Virtual Tour Home Page
 <a href="https://sm.ms/image/USAyBCaqfh3g6wR" target="_blank"><img src="https://i.loli.net/2021/10/11/USAyBCaqfh3g6wR.jpg" width="15%" height="15%"></a>
 <a href="https://sm.ms/image/2METuQxySLe4cj6" target="_blank"><img src="https://i.loli.net/2021/10/11/2METuQxySLe4cj6.jpg" width="15%" height="15%"></a>
 <a href="https://sm.ms/image/kmtbKHq2TDzJepn" target="_blank"><img src="https://i.loli.net/2021/10/11/kmtbKHq2TDzJepn.jpg" width="15%" height="15%"></a>
