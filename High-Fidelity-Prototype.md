@@ -18,3 +18,6 @@ _Online Chatting & Moments_
 
 * Gives users a chatting interface to support direct communication with nearby users.
 * Users can view nearby users' moments to check their sharing.
+
+## Entrance
+<a href="https://sm.ms/image/mShQG97TJH26MXk" target="_blank"><img src="https://i.loli.net/2021/10/18/mShQG97TJH26MXk.png" width="10%" height="10%"></a>
