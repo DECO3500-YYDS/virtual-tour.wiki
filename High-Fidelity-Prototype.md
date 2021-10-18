@@ -36,11 +36,11 @@ To access the main page of this application, users must first create an account.
 <a href="https://sm.ms/image/JbOhEa2P1zy8G7R" target="_blank"><img src="https://i.loli.net/2021/10/18/JbOhEa2P1zy8G7R.png" width="20%" height="20%"></a>
 
 ### Attractions Details Page
-<a href="https://sm.ms/image/IvgDtahdz4n6lMf" target="_blank"><img src="https://i.loli.net/2021/10/18/IvgDtahdz4n6lMf.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/vcG6xhPbzMeFOwX" target="_blank"><img src="https://i.loli.net/2021/10/18/vcG6xhPbzMeFOwX.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/MxWipC25VESLae6" target="_blank"><img src="https://i.loli.net/2021/10/18/MxWipC25VESLae6.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/uXExyQiq7N1CHwv" target="_blank"><img src="https://i.loli.net/2021/10/18/uXExyQiq7N1CHwv.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/TRoUavhwCOgNZiq" target="_blank"><img src="https://i.loli.net/2021/10/18/TRoUavhwCOgNZiq.png" width="20%" height="20%"></a>
+<a href="https://sm.ms/image/IvgDtahdz4n6lMf" target="_blank"><img src="https://i.loli.net/2021/10/18/IvgDtahdz4n6lMf.png" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/vcG6xhPbzMeFOwX" target="_blank"><img src="https://i.loli.net/2021/10/18/vcG6xhPbzMeFOwX.png" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/MxWipC25VESLae6" target="_blank"><img src="https://i.loli.net/2021/10/18/MxWipC25VESLae6.png" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/uXExyQiq7N1CHwv" target="_blank"><img src="https://i.loli.net/2021/10/18/uXExyQiq7N1CHwv.png" width="15%" height="15%"></a>
+<a href="https://sm.ms/image/TRoUavhwCOgNZiq" target="_blank"><img src="https://i.loli.net/2021/10/18/TRoUavhwCOgNZiq.png" width="15%" height="15%"></a>
 
 This is the main function in the application, which is the virtual tour. Here, users can select the attractions to see the introductions of the attractions or have a virtual journey.
 
