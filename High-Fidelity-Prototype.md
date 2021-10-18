@@ -7,7 +7,7 @@ The prototype of Unity 3D cannot be shared by link, the codes are on the [home p
 
 _Virtual Tour_
 
-*  It is highlighted function in the system, and used on tourist attractions browsing. Users can travel virtually, and it will be improved in the next fidelity prototype by Unity 3D.
+*  It is highlighted function in the system, and used on tourist attractions browsing. Users can use it to travel virtually.
 
 _Real-time Map_
 
@@ -23,7 +23,7 @@ _Online Chatting & Moments_
 ## Entrance
 <a href="https://sm.ms/image/mShQG97TJH26MXk" target="_blank"><img src="https://i.loli.net/2021/10/18/mShQG97TJH26MXk.png" width="20%" height="20%"></a>
 
-## Login, Sign Up & Select Country
+### Login, Sign Up & Select Country
 <a href="https://sm.ms/image/T7V6DEtFROw3CYN" target="_blank"><img src="https://i.loli.net/2021/10/18/T7V6DEtFROw3CYN.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/ZmScLB6zjbdtlEw" target="_blank"><img src="https://i.loli.net/2021/10/18/ZmScLB6zjbdtlEw.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/J1bBEnSwujxfOkm" target="_blank"><img src="https://i.loli.net/2021/10/18/J1bBEnSwujxfOkm.png" width="20%" height="20%"></a>
@@ -35,11 +35,19 @@ To access the main page of this application, users must first create an account.
 <a href="https://sm.ms/image/N6vrUAkJ3cw2uRo" target="_blank"><img src="https://i.loli.net/2021/10/18/N6vrUAkJ3cw2uRo.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/JbOhEa2P1zy8G7R" target="_blank"><img src="https://i.loli.net/2021/10/18/JbOhEa2P1zy8G7R.png" width="20%" height="20%"></a>
 
-## Attractions Details Page
+### Attractions Details Page
 <a href="https://sm.ms/image/IvgDtahdz4n6lMf" target="_blank"><img src="https://i.loli.net/2021/10/18/IvgDtahdz4n6lMf.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/vcG6xhPbzMeFOwX" target="_blank"><img src="https://i.loli.net/2021/10/18/vcG6xhPbzMeFOwX.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/MxWipC25VESLae6" target="_blank"><img src="https://i.loli.net/2021/10/18/MxWipC25VESLae6.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/uXExyQiq7N1CHwv" target="_blank"><img src="https://i.loli.net/2021/10/18/uXExyQiq7N1CHwv.png" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/TRoUavhwCOgNZiq" target="_blank"><img src="https://i.loli.net/2021/10/18/TRoUavhwCOgNZiq.png" width="20%" height="20%"></a>
+
+This is the main function in the application, which is the virtual tour. Here, users can select the attractions to see the introductions of the attractions or have a virtual journey.
+
+* Tutorial: To help the users know how to operate at the home page.
+* See All: To see the whole attraction list of the city.
+* Attractions with the 3D Gallery Icon: Users can visit attractions in 3D here.
+* Attractions without the 3D Gallery Icon: This attraction cannot be visited in 3D, but users can still watch videos and pictures of the attraction, as well as read information about the attraction.
+* Sharing: Users can take screenshots while touring, the images are saved in the device's album, and they are able to share screenshots and sights to chat rooms or moments.
 
 ## Real-Time Map
