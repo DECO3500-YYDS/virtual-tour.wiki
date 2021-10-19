@@ -2,8 +2,6 @@
 Based on our system design principles, we switched to Adobe XD to develop our paper prototypes into medium-fidelity prototypes. After the last presentation, we interviewed some people, got some opinions from tutors, and did iterations from the last prototype.
 
 # Functions
-<a href="https://sm.ms/image/cVoM8TjG54EDItY" target="_blank"><img src="https://i.loli.net/2021/10/11/cVoM8TjG54EDItY.png" width="60%" height="60%"></a>
-
 _Virtual Tour_
 
 *  It is highlighted function in the system, and used on tourist attractions browsing. Users can travel virtually, and it will be improved in the next fidelity prototype by Unity 3D.
