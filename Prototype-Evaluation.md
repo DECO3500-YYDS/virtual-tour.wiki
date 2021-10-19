@@ -70,15 +70,15 @@ In the middle and later stages of prototype evaluation, cognitive walking can be
 
 4. If the correct action is performed will the user see that progress is being made towards their intended outcome?
 
-**Results of Data Analysis**  
+## Results of Data Analysis  
 The results showed that even though the XD software used as the test software did not have a good 3D interaction, VR was still the most interesting feature for users. All participants said their favorite feature was VR attraction visits, followed by maps. However, there are also some feedback from users. The main problem is that users do not know how to use the ICONS on the map with unclear meanings. Therefore, we plan to add an explanation page to show the meanings of ICONS with unclear meanings in the system. In addition, we invited 8 participants in the cognitive walkthrough, including design experts and students who have completed this course. Experts' advice was consistent, pointing to details such as forgotten passwords and whether the return flow was correct. Therefore, we will pay more attention to the details of the design, to ensure that users do not give the wrong perception.
 
 # Evaluation III
-**Design Walkthrough**  
+## Design Walkthrough
 
 In terms of method conduct, the walkthrough will begin by defining one or more tasks that the user expects to perform, which is often a core function of the design concept. It is helpful to find defects or weaknesses in the design concept and to provide the designer with information that can be corrected in the work product. 
 
-Tasks for evaluation:  
+**Tasks for evaluation:**  
 a.	Click sign up to the application and set up the basic personal information, authorize Health Hero access to your data.  
 b.	Select your food preference (Beef) to generate your weekly plan.  
 c.	Click ‘Continue’ button and jump to select your food allergies (Milk).  
@@ -91,14 +91,14 @@ i.	Edit Sunday’s eating plan and increase the lunch’s calorie (1100kcal).
 j.	Jump to the personal profile page to print your health report.  
 k.	Try to edit your user name in the profile page.  
 
-**SUS**  
+## SUS  
 
 The System Usability Scale (SUS) is a measurement of the ease of use of product system functions, it consists of 10 questions. SUS's scores are calculated on a percentage scale, providing an effective measure of availability the system, especially when competitors are analysing, where the differences between SUS's data are minimal.   
 
 <img src="https://s3.jpg.cm/2021/10/20/IB4IWi.png" alt="Picture1" border="0" height="60%" width="60%"><br>
 
 
-**Results of Data Analysis**  
+## Results of Data Analysis
 For the high-fidelity prototype test, users generally give good feedback and the task is completed smoothly. However, there are some details, such as  few ICONS are still confusing, the popover design is not beautiful, and not clear enough. Therefore, we improved the interface of popover, enlarged the text and redesigned the layout and ICONS, aiming to give users a clearer feeling. In addition, some users suggested that the introduction of scenic spots should be richer, so we have added new content in the follow-up.
 
 <img src="https://s3.jpg.cm/2021/10/20/IB4LJk.png" alt="Picture2" border="0"> <br>
