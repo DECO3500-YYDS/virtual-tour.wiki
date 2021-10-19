@@ -10,6 +10,5 @@ The past two years have been difficult for tourists. Lockdowns may be helpful in
 # Promotional Material
 ## Poster
 ## Brochure
-<a href="https://sm.ms/image/WfuHIMv1OmUoCTD" target="_blank"><img src="https://i.loli.net/2021/10/19/WfuHIMv1OmUoCTD.png" width="50%" height="50%"></a>
-<a href="https://sm.ms/image/x4yDs2q6eVurXgQ" target="_blank"><img src="https://i.loli.net/2021/10/19/x4yDs2q6eVurXgQ.png" width="50%" height="50%"></a>
-
+<a href="https://imagelol.com/image/IB1HxD"><img src="https://s3.jpg.cm/2021/10/19/IB1HxD.md.png" alt="IB1HxD.md.png" border="0"></a>
+<a href="https://imagelol.com/image/IB11oX"><img src="https://s3.jpg.cm/2021/10/19/IB11oX.md.png" alt="IB11oX.md.png" border="0"></a>
