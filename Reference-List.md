@@ -1,6 +1,6 @@
-Guttentag, D. (2010) _Virtual reality: Applications and implications for tourism, 31(5),_ 637-651. https://www.sciencedirect.com/science/article/abs/pii/S0261517709001332?via%3Dihub 
+Guttentag, D. (2010) _Virtual reality: Applications and implications for tourism, 31(5),_ 637-651. https://www.sciencedirect.com/science/article/abs/pii/S0261517709001332?via%3Dihub   
 
-Kelly, J., Skibitsky, J., Kenney, J., Dai, C., & Suleman, D. (2004). Virtual Chat World (VCW). _Journal Of Computing Sciences In Colleges, 19(5),_ 304-305. https://dl.acm.org/doi/10.5555/1060081.1060133
+Kelly, J., Skibitsky, J., Kenney, J., Dai, C., & Suleman, D. (2004). Virtual Chat World (VCW). _Journal Of Computing Sciences In Colleges, 19(5),_ 304-305. https://dl.acm.org/doi/10.5555/1060081.1060133  
 
 Kim, S., Coffin, C., & Höllerer, T. (2009). Relocalization using virtual keyframes for online environment map construction. _Association for Computing Machinery,_ 127-134. https://doi.org/10.1145/1643928.1643958
 
