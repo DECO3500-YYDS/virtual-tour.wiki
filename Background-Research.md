@@ -35,7 +35,7 @@ Trust relationships are important when consumers shop. Compared with online shop
 According to the results of the questionnaire, it found that users prefer VR and travel notes to increase their sense of experience, and they are keen on the introduction and sharing of scenic spots, so that they can easily explore different cultures. However, as an online travel application, users are also worried about the problem of traveling alone, so our design will also focus on how to improve the way of social communication between users.
 
 ## Interview
-### Interview Questions
+**Interview Questions**
 * If there was a way to travel without leaving home, would you be willing to try it? If not, why? If so, what form would you like to take?
 * If there is an application for virtual travel, what features do you think would appeal to you?
 * How do you think you can better interact with others in virtual travel software?
