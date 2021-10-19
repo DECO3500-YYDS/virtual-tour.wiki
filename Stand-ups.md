@@ -1,6 +1,7 @@
 # Stand ups I
 ## Initial achievements
 Throughout the previous weeks, we have been focusing on user and domain research and analyzing them. After this, we created the version of the application through a low-fidelity prototype and we discussed building the final version of the low-fidelity prototype.
+
 <a href="https://sm.ms/image/lm4efEpdZuVoCMT" target="_blank"><img src="https://i.loli.net/2021/10/17/lm4efEpdZuVoCMT.png" width="60%" height="60%"></a>
 
 ## Feedback
