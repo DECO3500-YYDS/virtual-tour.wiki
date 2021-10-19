@@ -1,1 +1,1 @@
-x
+Yang, T., Lai, I., Fan, Z., & Mo, Q. (2021). The impact of a 360° virtual tour on the reduction of psychological stress caused by COVID-19. Technology In Society, 64, 101514. https://doi.org/10.1016/j.techsoc.2020.101514
