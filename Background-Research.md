@@ -28,6 +28,12 @@ This paper proposes to add capture and pointing technology and virtual shopping 
 Trust relationships are important when consumers shop. Compared with online shopping, the virtual shopping environment provides users with more intuitive product information, but it also has limitations (Nassiri, N. 2009).
 
 #  User Research
+## Questionnaire
+<img src="https://s3.jpg.cm/2021/10/20/IB4qGy.png" alt="2" border="0" height="80%" width="80%">  
+
+**Results of data:**  
+According to the results of the questionnaire, it found that users prefer VR and travel notes to increase their sense of experience, and they are keen on the introduction and sharing of scenic spots, so that they can easily explore different cultures. However, as an online travel application, users are also worried about the problem of traveling alone, so our design will also focus on how to improve the way of social communication between users.
+
 ## Interview
 ### Interview Questions
 * If there was a way to travel without leaving home, would you be willing to try it? If not, why? If so, what form would you like to take?
@@ -35,6 +41,9 @@ Trust relationships are important when consumers shop. Compared with online shop
 * How do you think you can better interact with others in virtual travel software?
 * How do you think mobile could work better in virtual travel software?
 * Does the current concept solve the problem? Why or why not?
+
+**Results of data:** 
+According to the interview results, users are eager for more communication and sharing to increase their user experience, rather than just visiting virtual attractions alone. Communication and interaction with friends can make them more interested in using virtual attractions. In addition, for suggestions on virtual tour mode, they all prefer to use 3D mode, and believe that this kind of open-world approach and the freedom to explore makes them more interested in using the system. 
 
 ##  Persona
 <img src="https://s3.jpg.cm/2021/10/19/IBwkP2.png" alt="image2" border="0">
@@ -46,3 +55,6 @@ Trust relationships are important when consumers shop. Compared with online shop
 ##  Interaction Scenario
 <img src="https://s3.jpg.cm/2021/10/19/IBw4kO.jpg" alt="image1" border="0">
 <img src="https://s3.jpg.cm/2021/10/19/IBwB9w.jpg" alt="image3" border="0">
+
+## Initial Design Concept
+To conclue, the initial design concept will focus on the way of map interaction and VR browsing. Meanwhile, the chatting and journals sharing will also be designed to increase the social experience of users, in order to make them not feel lonely.
