@@ -36,9 +36,7 @@ To access the main page of this application, users must first create an account.
 <a href="https://sm.ms/image/JbOhEa2P1zy8G7R" target="_blank"><img src="https://i.loli.net/2021/10/18/JbOhEa2P1zy8G7R.png" width="20%" height="20%"></a>
 
 ### Attractions Details Page
-<a href="https://sm.ms/image/IvgDtahdz4n6lMf" target="_blank"><img src="https://i.loli.net/2021/10/18/IvgDtahdz4n6lMf.png" width="15%" height="15%"></a>
-<a href="https://sm.ms/image/vcG6xhPbzMeFOwX" target="_blank"><img src="https://i.loli.net/2021/10/18/vcG6xhPbzMeFOwX.png" width="15%" height="15%"></a>
-<a href="https://sm.ms/image/MxWipC25VESLae6" target="_blank"><img src="https://i.loli.net/2021/10/18/MxWipC25VESLae6.png" width="15%" height="15%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBFJ1f.png" alt="3D" border="0" width="17.5%" height="17.5%">
 <a href="https://sm.ms/image/uXExyQiq7N1CHwv" target="_blank"><img src="https://i.loli.net/2021/10/18/uXExyQiq7N1CHwv.png" width="15%" height="15%"></a>
 <a href="https://sm.ms/image/TRoUavhwCOgNZiq" target="_blank"><img src="https://i.loli.net/2021/10/18/TRoUavhwCOgNZiq.png" width="15%" height="15%"></a>
 
@@ -51,3 +49,18 @@ This is the main function in the application, which is the virtual tour. Here, u
 * Sharing: Users can take screenshots while touring, the images are saved in the device's album, and they are able to share screenshots and sights to chat rooms or moments.
 
 ## Real-Time Map
+<img src="https://s3.jpg.cm/2021/10/19/IBmgQG.png" alt="26" border="0" width="10%" height="10%">
+<img src="https://s3.jpg.cm/2021/10/19/IBmzS4.png" alt="27" border="0" width="10%" height="10%">
+<img src="https://s3.jpg.cm/2021/10/19/IBmp4C.png" alt="19" border="0" width="10%" height="10%">
+<img src="https://s3.jpg.cm/2021/10/19/IBmB9u.png" alt="20" border="0" width="10%" height="10%">
+<img src="https://s3.jpg.cm/2021/10/19/IBmo8R.png" alt="21" border="0" width="10%" height="10%">
+<img src="https://s3.jpg.cm/2021/10/19/IBm4kz.png" alt="24" border="0" width="10%" height="10%">
+<img src="https://s3.jpg.cm/2021/10/19/IBmvMt.png" alt="25" border="0" width="10%" height="10%">
+
+## Messages
+<img src="https://s3.jpg.cm/2021/10/19/IBvbiO.png" alt="29" border="0" width="15%" height="15%">
+<img src="https://s3.jpg.cm/2021/10/19/IBvXIL.png" alt="30" border="0" width="15%" height="15%">
+<img src="https://s3.jpg.cm/2021/10/19/IBv8zH.png" alt="31" border="0" width="15%" height="15%">
+<img src="https://s3.jpg.cm/2021/10/19/IBvUwU.png" alt="32" border="0" width="15%" height="15%">
+<img src="https://s3.jpg.cm/2021/10/19/IBvccf.png" alt="33" border="0" width="15%" height="15%">
+<img src="https://s3.jpg.cm/2021/10/19/IBv1lw.png" alt="34" border="0" width="15%" height="15%">
