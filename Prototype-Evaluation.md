@@ -1,34 +1,27 @@
 # Evaluation I
 ## Interview
-### Interview Question
+**Interview Questions**
 * What do you think of the platform for the project?
 * What are your thoughts on the features in the current concept?
 * How effective is the system in alleviating anxiety about travel in an epidemic?
 * Are there any features you would like to see but the system hasn't been implemented yet?
 
-### Participant Responses
-**Participant 1**
+**Participant Responses**  
+- Participant 1
 
 He thought the virtual travel feature was good but VR glasses were too heavy and inconvenient to wear, and he suggested we develop the project on the mobile phone platforms. Also, the sharing feature would help him travel with friends and relax, but the shopping feature was too redundant and he thought it could be removed. Moreover, he thought the app could add a map feature to record the user's coordinates and mark the attractions on it, which was a feature he wished the project to include.
 
-**Participant 2**
+- Participant 2
 
 She has high requirements for VR environments and thought it was a great idea to use VR scenes for the project, but it was too difficult to meet her standards. The VR glasses were too expensive for her, and she did not want to spend too much for the virtual trip. She suggested that we do 360° virtual travel on mobile, which saves money for users and also satisfies their needs to some extent. Moreover, she felt that the shopping function was too redundant and blurred the focus and main features of the project, and suggested that we eliminate this feature.
 
 # Evaluation II
-##  Evaluation protocol
-### Consent
-The user reads through, fills in, and signs the consent form. Thank you for your consent. You can exit this task at any time without any negative impact on you.
 
-### Task 1: Think aloud
-Instructions
-We would like you to follow the instructions below and complete the task.  You will be given 15 minutes to work on the task.
-Please remember that we are not assessing you, we are assessing the software that you are using.
+## Think aloud
 
-Do you have any questions about the task?
+As a common method of user evaluation, thinking out loud allows users to express their thoughts, not only to give feedback on their design problems, but also to provide the designer with user experience inspiration to improve the design.
 
-Today, we hope you complete the following tasks:
-
+Tasks:
 1. Complete new user registration
 
 2. Choose Australia as the destination country you want to go to
@@ -48,39 +41,27 @@ Today, we hope you complete the following tasks:
 9. Have a conversation with friend ‘Frank’
 
 10. Sign out to the home page
+<br>
 
-### Task Details
-Collect user feedback for each task		
+**Further questions**	
+	
+1. What do you like most about the app structure/organization?  
 
-### Task 2:  Further questions		
-Interview with the user, sample questions:
+2. What do you like least about the app structure/organization?  
 
-**1. What do you like most about the app structure/organization?**
+3. Which task do you think is the easiest to complete?  
 
-I like the interface of destination tourism information best. I can clearly see which local scenic spots are the most popular, and it is convenient to see pictures of the landscape on the page.
+4. Which task do you think is the hardest/confused to complete?  
 
-**2. What do you like least about the app structure/organization?**
+5. Is there anything you expect to find that is not there?
 
-I think the color of the website can be changed slightly because the overall color looks a bit like takeout software rather than travel software.
+6. Any suggestions on how to improve the app?  
 
-**3. Which task do you think is the easiest to complete?**
+## Cognitive Walkthrough
+			
+In the middle and later stages of prototype evaluation, cognitive walking can be very helpful as a test without users. It focuses on whether the user can judge the correct next operation according to the clues provided in each operation step, helping the designer to ensure that the function of the system can be successfully completed by the user.  
 
-I think the simplest task should be to register because the content of the registration interface is clear and the keywords also have highlight
-
-**4. Which task do you think is the hardest/confused to complete?**
-
-In step 7, I clicked the '1'. I thought it would pop up something similar to a landmark like the character icon above. As a result, I directly jumped to another interface. Suddenly, it seems that the middle connection part is gone, and from the user's point of view, if I want to click other '1' icons, but because of the wrong point, It's annoying to jump to the introduction of another scenic spot. You can consider adding a connecting part in the middle.
-
-**5. Is there anything you expect to find that is not there?**
-
-I think the functions of this software are quite comprehensive. At present, I haven't found any functions that need to be added.
-
-**Any suggestions on how to improve the app?**
-
-
-### Task 3: Cognitive Walkthrough			
-
-Evaluators pose four questions as users go for each task:
+**Four questions need to be answered:**
 1. Will the user try and achieve the right outcome?
 
 2. Will the user notice that the correct action is available to them?
@@ -89,8 +70,8 @@ Evaluators pose four questions as users go for each task:
 
 4. If the correct action is performed will the user see that progress is being made towards their intended outcome?
 
-## Evaluation
-
+**Results of Data Analysis**  
+The results showed that even though the XD software used as the test software did not have a good 3D interaction, VR was still the most interesting feature for users. All participants said their favorite feature was VR attraction visits, followed by maps. However, there are also some feedback from users. The main problem is that users do not know how to use the ICONS on the map with unclear meanings. Therefore, we plan to add an explanation page to show the meanings of ICONS with unclear meanings in the system. In addition, we invited 8 participants in the cognitive walkthrough, including design experts and students who have completed this course. Experts' advice was consistent, pointing to details such as forgotten passwords and whether the return flow was correct. Therefore, we will pay more attention to the details of the design, to ensure that users do not give the wrong perception.
 
 # Evaluation III
 **Design Walkthrough**  
@@ -118,5 +99,9 @@ The System Usability Scale (SUS) is a measurement of the ease of use of product 
 
 
 **Results of Data Analysis**  
- 
+For the high-fidelity prototype test, users generally give good feedback and the task is completed smoothly. However, there are some details, such as  few ICONS are still confusing, the popover design is not beautiful, and not clear enough. Therefore, we improved the interface of popover, enlarged the text and redesigned the layout and ICONS, aiming to give users a clearer feeling. In addition, some users suggested that the introduction of scenic spots should be richer, so we have added new content in the follow-up.
+
+<img src="https://s3.jpg.cm/2021/10/20/IB4LJk.png" alt="Picture2" border="0"> <br>
+
+In addition, in the score of SUS, the VistsR system got an average score of 86.8, which is good, indicating that the system is still highly usable and can be further developed. One of the participates suggested that we add background music to play background music when visiting 3D scenic spots, such as when browsing Sydney Opera House, it will play opera. This is an interesting idea, since more research will be carried out in the future to realize this function.
 
