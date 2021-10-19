@@ -23,8 +23,8 @@ The desire of certain testers to encounter some technologies such as mapping, an
 
 # Promotional Material
 ## Poster
-<img src="https://s3.jpg.cm/2021/10/19/IB1TyC.png" alt="poster" border="0">
+<img src="https://s3.jpg.cm/2021/10/19/IBJNWE.png" alt="Poster" border="0">
 
 ## Brochure
-<a href="https://imagelol.com/image/IB1HxD"><img src="https://s3.jpg.cm/2021/10/19/IB1HxD.md.png" alt="IB1HxD.md.png" border="0"></a>
-<a href="https://imagelol.com/image/IB11oX"><img src="https://s3.jpg.cm/2021/10/19/IB11oX.md.png" alt="IB11oX.md.png" border="0"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBHZCO.png" alt="Brochure1" border="0" width="60%" height="60%">
+<img src="https://s3.jpg.cm/2021/10/19/IBHOrU.png" alt="Brochure2" border="0" width="60%" height="60%">
