@@ -5,12 +5,12 @@ The app UI will be in a minimalist style using cool-toned colors. Simple styling
 ### Colors
 Cool colors have been chosen, with aqua and white as the main color elements. Grey and grey-black accent colors are also available to assist as text colors.
 
-<img src="https://s3.jpg.cm/2021/10/19/IBYA5p.png" alt="colorpalette" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBYA5p.png" alt="colorpalette" border="0" width="50%" height="50%">
 
 ### Fonts
 The font selected for the app is Futura, which is available under an Open Font Licence. It will primarily be used in grey and grey-black without outlines.
 
-<img src="https://s3.jpg.cm/2021/10/19/IBYc0T.png" alt="font" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBYc0T.png" alt="font" border="0" width="50%" height="50%">
 
 ## Interface Designs
 ### Background
