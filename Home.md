@@ -9,6 +9,6 @@ The past two years have been difficult for tourists. Lockdowns may be helpful in
 ## Conference Poster
 <img src="https://s3.jpg.cm/2021/10/19/IBJNWE.png" alt="Poster" border="0">
 
-## Brochure
+## Brochures
 <img src="https://s3.jpg.cm/2021/10/19/IBHZCO.png" alt="Brochure1" border="0" width="60%" height="60%">
 <img src="https://s3.jpg.cm/2021/10/19/IBHOrU.png" alt="Brochure2" border="0" width="60%" height="60%">
