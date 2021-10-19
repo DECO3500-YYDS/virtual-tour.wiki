@@ -42,7 +42,7 @@ According to the results of the questionnaire, it found that users prefer VR and
 * How do you think mobile could work better in virtual travel software?
 * Does the current concept solve the problem? Why or why not?
 
-**Results of data:** 
+**Results of data:**   
 According to the interview results, users are eager for more communication and sharing to increase their user experience, rather than just visiting virtual attractions alone. Communication and interaction with friends can make them more interested in using virtual attractions. In addition, for suggestions on virtual tour mode, they all prefer to use 3D mode, and believe that this kind of open-world approach and the freedom to explore makes them more interested in using the system. 
 
 ##  Persona
