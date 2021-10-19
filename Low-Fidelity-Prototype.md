@@ -6,7 +6,6 @@ For the low-fid prototype, we worked on Figma. We made an original design that o
 [Link to Figma](https://www.figma.com/file/yKMINGdVrBAY5LkJX1dc5A/Prototype-of-VR-Tourism?node-id=0%3A1)
 
 # Functions
-<a href="https://sm.ms/image/lm4efEpdZuVoCMT" target="_blank"><img src="https://i.loli.net/2021/10/17/lm4efEpdZuVoCMT.png" width="60%" height="60%"></a>
 
 _Virtual Reality_  
 * The most important functions connect the whole system, including tourist attractions browsing, restaurant scene preview, souvenir display.
