@@ -3,7 +3,7 @@ To realize the virtual scene, we switched to Unity 3D to develop the 2D mid-fide
 The prototype of Unity 3D cannot be shared by link, the codes are on the [home page](https://github.com/DECO3500-YYDS/virtual-tour).
 
 # Functions
-<a href="https://sm.ms/image/61ciXTpeW4zDhSB" target="_blank"><img src="https://i.loli.net/2021/10/17/61ciXTpeW4zDhSB.png" width="60%" height="60%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwQ45.png" alt="Functions high" border="0" width="60%" height="60%">
 
 _Virtual Tour_
 
@@ -21,24 +21,24 @@ _Online Chatting & Moments_
 * Users can view nearby users' moments to check their sharing.
 
 ## Entrance
-<a href="https://sm.ms/image/mShQG97TJH26MXk" target="_blank"><img src="https://i.loli.net/2021/10/18/mShQG97TJH26MXk.png" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwXSG.png" alt="1" border="0" width="20%" height="20%">
 
 ### Login, Sign Up & Select Country
-<a href="https://sm.ms/image/T7V6DEtFROw3CYN" target="_blank"><img src="https://i.loli.net/2021/10/18/T7V6DEtFROw3CYN.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/ZmScLB6zjbdtlEw" target="_blank"><img src="https://i.loli.net/2021/10/18/ZmScLB6zjbdtlEw.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/J1bBEnSwujxfOkm" target="_blank"><img src="https://i.loli.net/2021/10/18/J1bBEnSwujxfOkm.png" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwbPX.png" alt="2" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwc24.png" alt="3" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBw14p.png" alt="6" border="0" width="20%" height="20%">
 
 To access the main page of this application, users must first create an account. Login accounts are essential since each user is required to have their own account system in later functions. Users can edit their profile information (e.g., name, address) at any time. Once through the page, users can start selecting the countries they want to virtually travel to.
 
 ## Virtual Tour Home Page
-<a href="https://sm.ms/image/VtYMxWFbBwiAT1e" target="_blank"><img src="https://i.loli.net/2021/10/18/VtYMxWFbBwiAT1e.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/N6vrUAkJ3cw2uRo" target="_blank"><img src="https://i.loli.net/2021/10/18/N6vrUAkJ3cw2uRo.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/JbOhEa2P1zy8G7R" target="_blank"><img src="https://i.loli.net/2021/10/18/JbOhEa2P1zy8G7R.png" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwubD.png" alt="8" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwtVT.png" alt="9" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwHM6.png" alt="11" border="0" width="20%" height="20%">
 
 ### Attractions Details Page
 <img src="https://s3.jpg.cm/2021/10/19/IBFJ1f.png" alt="3D" border="0" width="17.5%" height="17.5%">
-<a href="https://sm.ms/image/uXExyQiq7N1CHwv" target="_blank"><img src="https://i.loli.net/2021/10/18/uXExyQiq7N1CHwv.png" width="15%" height="15%"></a>
-<a href="https://sm.ms/image/TRoUavhwCOgNZiq" target="_blank"><img src="https://i.loli.net/2021/10/18/TRoUavhwCOgNZiq.png" width="15%" height="15%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwS9Q.png" alt="15" border="0" width="15%" height="15%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwNkE.png" alt="18" border="0" width="15%" height="15%">
 
 This is the main function in the application, which is the virtual tour. Here, users can select the attractions to see the introductions of the attractions or have a virtual journey.
 
