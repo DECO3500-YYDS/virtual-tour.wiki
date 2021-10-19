@@ -36,14 +36,12 @@ Trust relationships are important when consumers shop. Compared with online shop
 * How do you think mobile could work better in virtual travel software?
 * Does the current concept solve the problem? Why or why not?
 
-### Interview Feedbacks
-<img src="https://s3.jpg.cm/2021/10/19/IBwgQ8.png" alt="image5" border="0">
-
 ##  Persona
 <img src="https://s3.jpg.cm/2021/10/19/IBwkP2.png" alt="image2" border="0">
 <img src="https://s3.jpg.cm/2021/10/19/IBwE3W.png" alt="image4" border="0">
 
 ## Affinity Diagram
+<img src="https://s3.jpg.cm/2021/10/19/IBwgQ8.png" alt="image5" border="0">
 
 ##  Interaction Scenario
 <img src="https://s3.jpg.cm/2021/10/19/IBw4kO.jpg" alt="image1" border="0">
