@@ -2,7 +2,7 @@
 ## Initial achievements
 Throughout the previous weeks, we have been focusing on user and domain research and analyzing them. After this, we created the version of the application through a low-fidelity prototype and we discussed building the final version of the low-fidelity prototype.
 
-<a href="https://sm.ms/image/lm4efEpdZuVoCMT" target="_blank"><img src="https://i.loli.net/2021/10/17/lm4efEpdZuVoCMT.png" width="60%" height="60%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBw7br.png" alt="Functions low" border="0" width="60%" height="60%">
 
 ## Feedback
 * **The shopping feature is very confusing.**
@@ -13,7 +13,7 @@ Throughout the previous weeks, we have been focusing on user and domain research
 ## Initial achievements
 We revised our functions, redesigned the application, and built the medium-fidelity prototype. The medium-fidelity prototype has many differences from the low-fidelity prototype. We also did user testings for better iteration to the high-fidelity prototype.
 
-<a href="https://sm.ms/image/cVoM8TjG54EDItY" target="_blank"><img src="https://i.loli.net/2021/10/11/cVoM8TjG54EDItY.png" width="60%" height="60%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwdDC.png" alt="Functions mid" border="0" width="60%" height="60%">
 
 ### Feedback
 * **The social functions are too complicated.**
