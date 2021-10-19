@@ -9,9 +9,9 @@ Virtual reality (VR) can be used as a new form of tourism for tourists to visit 
 ## Online Chatting
 In today's fast-developing society, people can also use virtual reality technology to communicate with others. The article envisages a virtual chat room that can not only use text and image chat boxes, but also use virtual agents to sit together and chat in real scenes (Park, S., Ji, S., Ryu, D., & Cho, H. 2008).
 
-Chat software has changed the way modern people communicate, not only crossing the distance, but also improving the speed and accuracy of information transmission. VCM brings a new height to virtual reality. In the virtual world, users can walk, talk, interact in real time, and create virtual shopping malls and virtual meetings (Kelly, J., Skibitsky, J., Kenney, J., Dai, C., & Suleman, D. 2004).
+Chat software has changed the way modern people communicate, not only crossing distance but also improving the speed and accuracy of information transmission. VCM brings a new height to virtual reality. In the virtual world, users can walk, talk, interact in real-time, and create virtual shopping malls and virtual meetings (Kelly, J., Skibitsky, J., Kenney, J., Dai, C., & Suleman, D. 2004).
 
-Most of the map problems in virtual reality rely on real-time camera tracking and imaging. Use virtual keyframes to reposition the map environment to make the physical world a part of reality to enhance the user experience(Kim, S., Coffin, C., & Höllerer, T. 2009).
+Most of the map problems in virtual reality rely on real-time camera tracking and imaging. Use virtual keyframes to reposition the map environment to make the physical world a part of reality to enhance the user experience (Kim, S., Coffin, C., & Höllerer, T. 2009).
 
 ## Attractions/Food Sharing (dropped)
 Enhance the user experience by imitating sounds, such as drinking alcohol (Narumi, 2016).<br>
