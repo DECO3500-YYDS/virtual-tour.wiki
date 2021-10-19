@@ -93,4 +93,30 @@ Evaluators pose four questions as users go for each task:
 
 
 # Evaluation III
+**Design Walkthrough**  
+
+In terms of method conduct, the walkthrough will begin by defining one or more tasks that the user expects to perform, which is often a core function of the design concept. It is helpful to find defects or weaknesses in the design concept and to provide the designer with information that can be corrected in the work product. 
+
+Tasks for evaluation:  
+a.	Click sign up to the application and set up the basic personal information, authorize Health Hero access to your data.  
+b.	Select your food preference (Beef) to generate your weekly plan.  
+c.	Click ‘Continue’ button and jump to select your food allergies (Milk).  
+d.	Try to add more allergen which is not available in the list.  
+e.	Click the ‘Clock In’ button for plan clock in.  
+f.	Click the ‘Tap here’ button to add your own recipe.  
+g.	Add the scan image to the preference list or clock in as a meal.  
+h.	View the generated weekly plan and watch the tutorial video for Sunday.  
+i.	Edit Sunday’s eating plan and increase the lunch’s calorie (1100kcal).  
+j.	Jump to the personal profile page to print your health report.  
+k.	Try to edit your user name in the profile page.  
+
+**SUS**  
+
+The System Usability Scale (SUS) is a measurement of the ease of use of product system functions, it consists of 10 questions. SUS's scores are calculated on a percentage scale, providing an effective measure of availability the system, especially when competitors are analysing, where the differences between SUS's data are minimal.   
+
+<img src="https://s3.jpg.cm/2021/10/20/IB4IWi.png" alt="Picture1" border="0" height="60%" width="60%"><br>
+
+
+**Results of Data Analysis**  
+ 
 
