@@ -57,4 +57,4 @@ According to the interview results, users are eager for more communication and s
 <img src="https://s3.jpg.cm/2021/10/19/IBwB9w.jpg" alt="image3" border="0">
 
 ## Initial Design Concept
-To conclue, the initial design concept will focus on the way of map interaction and VR browsing. Meanwhile, the chatting and journals sharing will also be designed to increase the social experience of users, in order to make them not feel lonely.
+To conclue, the initial design concept will focus on the way of map interaction and VR browsing. Meanwhile, the chatting and journals sharing will also be designed to increase the social experience of users, in order to make them not feel lonely. Moreover, we also want to add the shopping features to support users' travel experience, so that they can buy some souvenirs during the trip. 
