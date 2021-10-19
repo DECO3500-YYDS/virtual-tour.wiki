@@ -24,11 +24,13 @@ The addition of snap-pointing technology in virtual scenes has achieved good res
 Consumers should pay attention to the relationship of trust when shopping, verbal communication is often more convincing than written expression (Nassiri, 2009).<br>
 
 #  User Research
-###  Persona
-<a href="https://sm.ms/image/OsYL84pftBMDbWw" target="_blank"><img src="https://i.loli.net/2021/10/16/OsYL84pftBMDbWw.png" ></a>
-<a href="https://sm.ms/image/LsBRmrzpCdMiaKF" target="_blank"><img src="https://i.loli.net/2021/10/16/LsBRmrzpCdMiaKF.png" ></a>
+##  Persona
+<img src="https://s3.jpg.cm/2021/10/19/IBwkP2.png" alt="image2" border="0">
+<img src="https://s3.jpg.cm/2021/10/19/IBwE3W.png" alt="image4" border="0">
 
 ## Affinity Diagram
-###  Interaction Scenario
-<a href="https://sm.ms/image/7ivu49sSGEfJCkW" target="_blank"><img src="https://i.loli.net/2021/10/16/7ivu49sSGEfJCkW.png" ></a>
-<a href="https://sm.ms/image/gj6aTpbXIRQLrc1" target="_blank"><img src="https://i.loli.net/2021/10/16/gj6aTpbXIRQLrc1.png" ></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwgQ8.png" alt="image5" border="0">
+
+##  Interaction Scenario
+<img src="https://s3.jpg.cm/2021/10/19/IBw4kO.jpg" alt="image1" border="0">
+<img src="https://s3.jpg.cm/2021/10/19/IBwB9w.jpg" alt="image3" border="0">
