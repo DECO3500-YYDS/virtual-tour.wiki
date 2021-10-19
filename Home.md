@@ -11,6 +11,6 @@ In interviews, respondents said they wanted to read the introductions and pictur
 # Promotional Material
 ## Poster
 ## Brochure
-<a href="https://sm.ms/image/WfuHIMv1OmUoCTD" target="_blank"><img src="https://i.loli.net/2021/10/19/WfuHIMv1OmUoCTD.png" width="40%" height="40%"></a>
-<a href="https://sm.ms/image/x4yDs2q6eVurXgQ" target="_blank"><img src="https://i.loli.net/2021/10/19/x4yDs2q6eVurXgQ.png" width="40%" height="40%"></a>
+<a href="https://sm.ms/image/WfuHIMv1OmUoCTD" target="_blank"><img src="https://i.loli.net/2021/10/19/WfuHIMv1OmUoCTD.png" width="50%" height="50%"></a>
+<a href="https://sm.ms/image/x4yDs2q6eVurXgQ" target="_blank"><img src="https://i.loli.net/2021/10/19/x4yDs2q6eVurXgQ.png" width="50%" height="50%"></a>
 
