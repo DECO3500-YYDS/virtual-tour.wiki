@@ -7,7 +7,7 @@ The past two years have been difficult for tourists. Lockdowns may be helpful in
 
 # Promotional Material
 ## Kickstarter Video
-
+https://youtu.be/6-n5O8GcuZM
 
 ## Conference Poster
 <img src="https://s3.jpg.cm/2021/10/19/IBJNWE.png" alt="Poster" border="0">
