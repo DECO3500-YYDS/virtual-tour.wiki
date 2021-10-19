@@ -32,6 +32,8 @@ To access the main page of this application, users must first create an account.
 ## Virtual Tour Home Page
 <a href="https://sm.ms/image/USAyBCaqfh3g6wR" target="_blank"><img src="https://i.loli.net/2021/10/11/USAyBCaqfh3g6wR.jpg" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/2METuQxySLe4cj6" target="_blank"><img src="https://i.loli.net/2021/10/11/2METuQxySLe4cj6.jpg" width="20%" height="20%"></a>
+
+### Attractions Details Page
 <a href="https://sm.ms/image/kmtbKHq2TDzJepn" target="_blank"><img src="https://i.loli.net/2021/10/11/kmtbKHq2TDzJepn.jpg" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/kzlBZI6TucWjDgK" target="_blank"><img src="https://i.loli.net/2021/10/11/kzlBZI6TucWjDgK.jpg" width="20%" height="20%"></a>
 <a href="https://sm.ms/image/ayn3HhbtIBeUmA9" target="_blank"><img src="https://i.loli.net/2021/10/11/ayn3HhbtIBeUmA9.jpg" width="20%" height="20%"></a>
