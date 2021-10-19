@@ -25,5 +25,7 @@
 
 ***
 
+[Promotional Material](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Promotional-Material)
+
 [Reference List](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Reference-List)
 
