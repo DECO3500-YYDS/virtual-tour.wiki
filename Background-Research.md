@@ -25,19 +25,21 @@ Consumers should pay attention to the relationship of trust when shopping, verba
 
 #  User Research
 ## Interview
-### Interview Question
+### Interview Questions
 * If there was a way to travel without leaving home, would you be willing to try it? If not, why? If so, what form would you like to take?
 * If there is an application for virtual travel, what features do you think would appeal to you?
 * How do you think you can better interact with others in virtual travel software?
 * How do you think mobile could work better in virtual travel software?
 * Does the current concept solve the problem? Why or why not?
 
+### Interview Feedbacks
+<img src="https://s3.jpg.cm/2021/10/19/IBwgQ8.png" alt="image5" border="0">
+
 ##  Persona
 <img src="https://s3.jpg.cm/2021/10/19/IBwkP2.png" alt="image2" border="0">
 <img src="https://s3.jpg.cm/2021/10/19/IBwE3W.png" alt="image4" border="0">
 
 ## Affinity Diagram
-<img src="https://s3.jpg.cm/2021/10/19/IBwgQ8.png" alt="image5" border="0">
 
 ##  Interaction Scenario
 <img src="https://s3.jpg.cm/2021/10/19/IBw4kO.jpg" alt="image1" border="0">
