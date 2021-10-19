@@ -1,17 +1,11 @@
 # Evaluation I
-
-![](https://i.loli.net/2021/10/13/6JYEwqKrZUOGX9Q.png)
+<img src="https://s3.jpg.cm/2021/10/19/IBw3Re.png" alt="low" border="0">
 
 ## Interview
-### Interview Questions
-* If there was a way to travel without leaving home, would you be willing to try it? If not, why? If so, what form would you like to take?
-* If there is an application for virtual travel, what features do you think would appeal to you?
-* How do you think you can better interact with others in virtual travel software?
-* How do you think mobile could work better in virtual travel software?
+### Interview Question
 * How effective is the system in alleviating anxiety about travel in an epidemic?
 * What are your thoughts on the features in the current concept?
 * Are there any features you would like to see but the system hasn't been implemented yet?
-* Does the current concept solve the problem? Why or why not?
 
 ### Participant Responses
 **Participant 1**
