@@ -14,14 +14,14 @@ Chat software has changed the way modern people communicate, not only crossing d
 Most of the map problems in virtual reality rely on real-time camera tracking and imaging. Use virtual keyframes to reposition the map environment to make the physical world a part of reality to enhance the user experience (Kim, S., Coffin, C., & Höllerer, T. 2009).
 
 ## Attractions/Food Sharing (dropped)
-Enhance the user experience by imitating sounds, such as drinking alcohol (Narumi, 2016).<br>
-Users have the motivation of gourmet tourism, and evidence shows users can gain cultural experience through travel (Su et al., 2020).<br>
-Visualize data to provide good-performing restaurants or food to interested users through a rating system (Sarkar et al., 2021).<be>
+Virtual technology changes human perception by imitating external information and enhancing human-food interaction. For example, the sound of tasting food can be simulated to enrich the auditory experience of customers to achieve the effect of increasing appetite (Narumi, T. 2016).
+
+The analysis through the digital model not only explains the motivation and purpose of tourists' food tourism but also explains the behavior intentions of food-loving tourists. Among them, marketing strategies, reasonable event organization, and reviews are all factors that affect the attitude and motivation of gourmet tourists(Su, D., Johnson, L., & O'Mahony, B. 2020).
+
+This article uses algorithms and calculation formulas to visualize Zomato's data and summarizes the target users. The data system should be diversified. For example, use a scoring system and a recommendation system to make recommendations for target users based on the users' initial orders and needs (Sarkar, A., Baksy, A., & Kirpalani, V. 2021).
 
 ## Online Shopping (dropped)
-Shopping with voice input allows users to have an immersive shopping experience (Speicher et al., 2017).<br>
-The addition of snap-pointing technology in virtual scenes has achieved good results in promoting novelty and interest (Speicher et al., 2018).<br>
-Consumers should pay attention to the relationship of trust when shopping, verbal communication is often more convincing than written expression (Nassiri, 2009).<br>
+
 
 #  User Research
 ## Interview
