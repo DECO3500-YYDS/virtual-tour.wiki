@@ -21,7 +21,11 @@ The analysis through the digital model not only explains the motivation and purp
 This article uses algorithms and calculation formulas to visualize Zomato's data and summarizes the target users. The data system should be diversified. For example, use a scoring system and a recommendation system to make recommendations for target users based on the users' initial orders and needs (Sarkar, A., Baksy, A., & Kirpalani, V. 2021).
 
 ## Online Shopping (dropped)
+This paper designs and implements a VR shopping scene with a voice input function. According to the user’s feedback and observations in the experiment, VR shopping has a more advanced visual model, which provides consumers with immersive virtual reality, allowing users to obtain an immersive shopping experience (Speicher, M., Cucerca, S., & Krüger, A. 2017).
 
+This paper proposes to add capture and pointing technology and virtual shopping cart technology to the virtual shopping scene. Use a motion controller with buttons to achieve interaction. This technology can achieve good customer satisfaction in virtual reality shopping and increase immersion and user experience (Speicher, M., Hell, P., Daiber, F., Simeone, A., & Krüger, A. 2018).
+
+Trust relationships are important when consumers shop. Compared with online shopping, the virtual shopping environment provides users with more intuitive product information, but it also has limitations (Nassiri, N. 2009).
 
 #  User Research
 ## Interview
