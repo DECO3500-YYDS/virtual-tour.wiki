@@ -1,8 +1,10 @@
 #  Literature Research
 ## Virtual Reality
-VR technology can easily meet the user's pleasure and emotional experience (Pestek & Sarvan, 2021).<br>
-VR and tourism have combined advantages and already have applications, such as visiting museums online (Yung & Catheryn, 2020).<br>
-Using VR technology to visit ancient sites has environmental protection advantages (Guttentag, 2010).<br>
+VR can help users enjoy the travel experience without being disturbed by others, and provide users with a preview experience of destinations and attractions. Tourists can easily meet their travel needs, and they can also enjoy a pleasant emotional experience through VR technology (Pestek, A. & Sarvan, M. 2021).
+
+VR technology can provide physical immersion and psychological presence and can provide users with their needs as tourists. Many companies have launched virtual reality products. This shows that VR and AR tools have moved out of the early experimental development stage and entered the market. (Yung, R., & Catheryn, K. L. 2019).
+
+Virtual reality (VR) can be used as a new form of tourism for tourists to visit ancient ruins and environmental protection sites. VR also has advantages for environmental protection, for the natural environment that cannot be destroyed by human activities but can be visited in a virtual world (Guttentag, D. 2010).
 
 ## Online Chatting
 A new way to chat is to create virtual scenes to enhance the experience, such as providing users with controllable avatars like games (Park et al., 2008).<br>
