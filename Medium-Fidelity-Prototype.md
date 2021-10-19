@@ -18,42 +18,42 @@ _Real-time Map_
 * A map tutorial was added to guide users on how to use the map and explain the meaning of each icon.
 
 ## Entrance  
-<a href="https://sm.ms/image/Q3C5j6ETFmMpq4H" target="_blank"><img src="https://i.loli.net/2021/10/11/Q3C5j6ETFmMpq4H.png" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwiQz.png" alt="1" border="0" width="20%" height="20%">
 
 ## Login, Sign Up & Select Country
-<a href="https://sm.ms/image/nNqJSkBCpDyLUVl" target="_blank"><img src="https://i.loli.net/2021/10/11/nNqJSkBCpDyLUVl.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/1h29zsI7L8vJneq" target="_blank"><img src="https://i.loli.net/2021/10/11/1h29zsI7L8vJneq.png" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/ao4qQjZsBilhnU7" target="_blank"><img src="https://i.loli.net/2021/10/11/ao4qQjZsBilhnU7.png" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwxYu.png" alt="2" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwTTR.png" alt="3" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwDCG.png" alt="4" border="0" width="20%" height="20%">
 
 To access the main page of this application, users must first create an account. Login accounts are essential since each user is required to have their own account system in later functions. Users can edit their profile information (e.g., name, address) at any time. Once through the page, users can start selecting the countries they want to virtually travel to.
 
 ## Virtual Tour Home Page
-<a href="https://sm.ms/image/USAyBCaqfh3g6wR" target="_blank"><img src="https://i.loli.net/2021/10/11/USAyBCaqfh3g6wR.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/2METuQxySLe4cj6" target="_blank"><img src="https://i.loli.net/2021/10/11/2METuQxySLe4cj6.jpg" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBwZ1X.png" alt="1" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBwOR4.png" alt="2" border="0" width="20%" height="20%">
 
 ### Attractions Details Page
-<a href="https://sm.ms/image/kmtbKHq2TDzJepn" target="_blank"><img src="https://i.loli.net/2021/10/11/kmtbKHq2TDzJepn.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/kzlBZI6TucWjDgK" target="_blank"><img src="https://i.loli.net/2021/10/11/kzlBZI6TucWjDgK.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/ayn3HhbtIBeUmA9" target="_blank"><img src="https://i.loli.net/2021/10/11/ayn3HhbtIBeUmA9.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/qKckwQ4BtSCbYHy" target="_blank"><img src="https://i.loli.net/2021/10/11/qKckwQ4BtSCbYHy.jpg" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBoIOp.png" alt="3" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBoGBD.png" alt="4" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBoRmT.png" alt="4" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBoPA6.png" alt="5" border="0" width="20%" height="20%">
 
 ## Map
-<a href="https://sm.ms/image/1mHha9PgldWif3E" target="_blank"><img src="https://i.loli.net/2021/10/11/1mHha9PgldWif3E.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/DATdKLGBQUwJ1Wu" target="_blank"><img src="https://i.loli.net/2021/10/11/DATdKLGBQUwJ1Wu.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/NgwIW7zpyLehP29" target="_blank"><img src="https://i.loli.net/2021/10/11/NgwIW7zpyLehP29.jpg" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBoqTE.png" alt="1" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBondQ.png" alt="2" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBo5Yh.png" alt="3" border="0" width="20%" height="20%">
 
 ## Community
-<a href="https://sm.ms/image/3Kn5TZQaJwN4CRr" target="_blank"><img src="https://i.loli.net/2021/10/11/3Kn5TZQaJwN4CRr.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/C1eKjncm3uH9VN4" target="_blank"><img src="https://i.loli.net/2021/10/11/C1eKjncm3uH9VN4.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/z1xMSvfPB4TEjuQ" target="_blank"><img src="https://i.loli.net/2021/10/12/z1xMSvfPB4TEjuQ.jpg" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBoe12.png" alt="1" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBodqW.png" alt="2" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBo7CS.png" alt="3" border="0" width="20%" height="20%">
 
 ## Messages
-<a href="https://sm.ms/image/nDRTkwQcMGZVljO" target="_blank"><img src="https://i.loli.net/2021/10/12/nDRTkwQcMGZVljO.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/wNY8lsXEK63Oe5J" target="_blank"><img src="https://i.loli.net/2021/10/12/wNY8lsXEK63Oe5J.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/dfrw1IoNTMUjCGm" target="_blank"><img src="https://i.loli.net/2021/10/12/dfrw1IoNTMUjCGm.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/N79DVnbeFKIOiLq" target="_blank"><img src="https://i.loli.net/2021/10/12/N79DVnbeFKIOiLq.jpg" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBo8Af.png" alt="1" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBolfH.png" alt="2" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBo6ZL.png" alt="3" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBoApU.png" alt="4" border="0" width="20%" height="20%">
 
 ## Profile
-<a href="https://sm.ms/image/haeI6OMTAL8jf7K" target="_blank"><img src="https://i.loli.net/2021/10/12/haeI6OMTAL8jf7K.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/JkAKoLNMQZTESsY" target="_blank"><img src="https://i.loli.net/2021/10/12/JkAKoLNMQZTESsY.jpg" width="20%" height="20%"></a>
-<a href="https://sm.ms/image/dQ2CX4qVzbHBolU" target="_blank"><img src="https://i.loli.net/2021/10/12/dQ2CX4qVzbHBolU.jpg" width="20%" height="20%"></a>
+<img src="https://s3.jpg.cm/2021/10/19/IBoUdw.png" alt="1" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBoXTO.png" alt="2" border="0" width="20%" height="20%">
+<img src="https://s3.jpg.cm/2021/10/19/IBobr8.png" alt="3" border="0" width="20%" height="20%">
