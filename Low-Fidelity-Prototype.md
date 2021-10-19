@@ -25,7 +25,7 @@ _Attractions/Food Sharing_
 
 This feature will be throughout the system, including tourist attractions viewing, restaurant scene preview, and souvenir display. The VR function will be displayed in the bottom left of each interface that supports this feature, and users can click the icon to load the VR mode.
 
-## Online Shopping (Dropped due to user feedback)
+## Online Shopping (Dropped later due to user feedback)
 <a href="https://sm.ms/image/n1F3COpZrjRcYMa" target="_blank"><img src="https://i.loli.net/2021/10/17/n1F3COpZrjRcYMa.jpg" width="15%" height="15%"></a>
 <a href="https://sm.ms/image/QuSkCLZhUDIfgVq" target="_blank"><img src="https://i.loli.net/2021/10/17/QuSkCLZhUDIfgVq.jpg" width="15%" height="15%"></a>
 <a href="https://sm.ms/image/9POMAhnZNpe4Kv2" target="_blank"><img src="https://i.loli.net/2021/10/17/9POMAhnZNpe4Kv2.jpg" width="15%" height="15%"></a>
