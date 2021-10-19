@@ -7,9 +7,11 @@ VR technology can provide physical immersion and psychological presence and can 
 Virtual reality (VR) can be used as a new form of tourism for tourists to visit ancient ruins and environmental protection sites. VR also has advantages for environmental protection, for the natural environment that cannot be destroyed by human activities but can be visited in a virtual world (Guttentag, D. 2010).
 
 ## Online Chatting
-A new way to chat is to create virtual scenes to enhance the experience, such as providing users with controllable avatars like games (Park et al., 2008).<br>
-Virtual Chat World can improve the speed and accuracy of information transmission in many areas, such as travel, shopping, and social networking (Kelly et al., 2004).<br>
-Virtual keyframe positioning map environment to enhance user experience (Kim et al., 2009).<br>
+In today's fast-developing society, people can also use virtual reality technology to communicate with others. The article envisages a virtual chat room that can not only use text and image chat boxes, but also use virtual agents to sit together and chat in real scenes (Park, S., Ji, S., Ryu, D., & Cho, H. 2008).
+
+Chat software has changed the way modern people communicate, not only crossing the distance, but also improving the speed and accuracy of information transmission. VCM brings a new height to virtual reality. In the virtual world, users can walk, talk, interact in real time, and create virtual shopping malls and virtual meetings (Kelly, J., Skibitsky, J., Kenney, J., Dai, C., & Suleman, D. 2004).
+
+Most of the map problems in virtual reality rely on real-time camera tracking and imaging. Use virtual keyframes to reposition the map environment to make the physical world a part of reality to enhance the user experience(Kim, S., Coffin, C., & Höllerer, T. 2009).
 
 ## Attractions/Food Sharing (dropped)
 Enhance the user experience by imitating sounds, such as drinking alcohol (Narumi, 2016).<br>
