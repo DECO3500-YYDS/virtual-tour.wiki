@@ -7,8 +7,6 @@
 
 [Background Research](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Background-Research)
 
-[Initial Design Concept](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Initial-Design-Concept)
-
 [Conceptual Model](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Conceptual-Model)
 
 [1. Low Fidelity Prototype](https://github.com/DECO3500-YYDS/virtual-tour/wiki/Low-Fidelity-Prototype)
