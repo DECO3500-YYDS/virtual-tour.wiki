@@ -15,6 +15,9 @@ He thought the virtual travel feature was good but VR glasses were too heavy and
 
 She has high requirements for VR environments and thought it was a great idea to use VR scenes for the project, but it was too difficult to meet her standards. The VR glasses were too expensive for her, and she did not want to spend too much for the virtual trip. She suggested that we do 360° virtual travel on mobile, which saves money for users and also satisfies their needs to some extent. Moreover, she felt that the shopping function was too redundant and blurred the focus and main features of the project, and suggested that we eliminate this feature.
 
+## Results of Data Analysis  
+The most important change in this evaluation that is we changed our concept from VR glasses to 3D zoon space, not only for easily develop and also due to the inconvenience For users to buy VR glasses, only the use of mobile phones will make the audience wider. In addition, we droped the shopping feature due to the users metioned it is more complex and easily to make user feel unclear about the core purpose of this system, from tour change to the shopping. Too many functions affect the core of our design concept instead.
+
 # Evaluation II
 
 ## Think aloud
