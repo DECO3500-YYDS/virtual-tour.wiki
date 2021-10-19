@@ -1,20 +1,19 @@
 # Evaluation I
-<img src="https://s3.jpg.cm/2021/10/19/IBw3Re.png" alt="low" border="0">
-
 ## Interview
 ### Interview Question
-* How effective is the system in alleviating anxiety about travel in an epidemic?
+* What do you think of the platform for the project?
 * What are your thoughts on the features in the current concept?
+* How effective is the system in alleviating anxiety about travel in an epidemic?
 * Are there any features you would like to see but the system hasn't been implemented yet?
 
 ### Participant Responses
 **Participant 1**
 
-Participant 1 liked to travel but was not interested in traveling without leaving his home, and thought only the virtual travel application with very top-notch technology would appeal to him. He felt that the social functions of the software should have the features for adding friends and traveling together, and the mobility functions should have features to teleport to a location via specific coordinates. He thought the VR feature was great and the sharing feature would help him travel with friends, but the shopping feature was too redundant and he thought it could be removed.
+He thought the virtual travel feature was good but VR glasses were too heavy and inconvenient to wear, and he suggested we develop the project on the mobile phone platforms. Also, the sharing feature would help him travel with friends and relax, but the shopping feature was too redundant and he thought it could be removed. Moreover, he thought the app could add a map feature to record the user's coordinates and mark the attractions on it, which was a feature he wished the project to include.
 
 **Participant 2**
 
-Participant 2 travels during his vacations and believes that the epidemic has affected his travel plans. He is willing to try to travel without leaving home, he usually likes to play games and wants to travel virtually as a game. He wants to travel with his friends in a social way and move in a way that he can control the front, back, left, and right with the joystick. He is not satisfied with the shopping function and thinks it can be removed. The suggestion for the system is that the scenes built can be more detailed.
+She has high requirements for VR environments and thought it was a great idea to use VR scenes for the project, but it was too difficult to meet her standards. The VR glasses were too expensive for her, and she did not want to spend too much for the virtual trip. She suggested that we do 360° virtual travel on mobile, which saves money for users and also satisfies their needs to some extent. Moreover, she felt that the shopping function was too redundant and blurred the focus and main features of the project, and suggested that we eliminate this feature.
 
 # Evaluation II
 ##  Evaluation protocol
