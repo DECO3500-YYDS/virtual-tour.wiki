@@ -110,3 +110,6 @@ For the high-fidelity prototype test, users generally give good feedback and the
 <img src="https://s3.jpg.cm/2021/10/20/IB4LJk.png" alt="Picture2" border="0"> <br>
 
 In addition, in the score of SUS, the VistsR system got an average score of 86.8, which is good, indicating that the system is still highly usable and can be further developed. One of the participates suggested that we add background music to play background music when visiting 3D scenic spots, such as when browsing Sydney Opera House, it will play opera. This is an interesting idea since more research will be carried out in the future to realize this function.
+
+# Future Plan
+In the user test, some users mentioned that if they could see the pop up window of basic information of users when they visiting the same city in real time, whether they could see the virtual character of other users while browsing 3D attractions. In our design concept, we used to have the concept of creating virtual characters for users to realize scene simulation interaction, giving users a feeling of face to face. However, due to technical reasons, this concept has not been implemented in the existing prototype. Therefore, in future plans, we will consider carrying out technical research in this area to achieve better interaction for VisitR.
