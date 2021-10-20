@@ -82,13 +82,21 @@ In terms of method conduct, the walkthrough will begin by defining one or more t
 
 **Tasks for evaluation:**  
 1. Select ‘Australia’ as a visiting country.
+
 2. View the help instructions on the home page.
+
 3. Select ‘Sydney Opera House’ and view details.
+
 4. View the help instructions on the map page.
+
 5. Look for the landmarks on the map to find Queen Victoria Building and click more to view the information.
+
 6. Return and click the person icon to view the nearby users.
+
 7. Click the ‘Messages’ button and view moments.
+
 8. Chat with Frank and view more information.
+
 9. Jump to the profile page and try the features, including footprints, moments, favorites, and photos.
 
 ## SUS  
