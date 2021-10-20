@@ -13,7 +13,7 @@ Chat software has changed the way modern people communicate, not only crossing d
 
 Most of the map problems in virtual reality rely on real-time camera tracking and imaging. Use virtual keyframes to reposition the map environment to make the physical world a part of reality to enhance the user experience (Kim, S., Coffin, C., & Höllerer, T. 2009).
 
-## Attractions/Food Sharing (dropped)
+## Attractions / Food Sharing (dropped)
 Virtual technology changes human perception by imitating external information and enhancing human-food interaction. For example, the sound of tasting food can be simulated to enrich the auditory experience of customers to achieve the effect of increasing appetite (Narumi, T. 2016).
 
 The analysis through the digital model not only explains the motivation and purpose of tourists' food tourism but also explains the behavior intentions of food-loving tourists. Among them, marketing strategies, reasonable event organization, and reviews are all factors that affect the attitude and motivation of gourmet tourists(Su, D., Johnson, L., & O'Mahony, B. 2020).
